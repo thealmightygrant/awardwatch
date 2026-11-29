@@ -33,7 +33,7 @@
     ],
     "return_origins": "any Europe airport represented in Seats.aero regional cache"
   },
-  "generated_at": "2026-11-28T19:00:24.648099+00:00",
+  "generated_at": "2026-11-29T19:27:09.384124+00:00",
   "notes": [
     "The return is deliberately open-jaw: it can leave from a different European city after the UK portion.",
     "This watch requires at least two reported business-class seats in both directions.",
@@ -449,11 +449,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 17990,
+          "taxes_minor_units": 17870,
           "trip_id": "3KqRd7U5tcVRlyhjbH7kSZbl30f"
         }
       ],
-      "updated_at": "2026-11-24T11:40:19.27019Z"
+      "updated_at": "2026-11-28T22:34:36.207466Z"
     },
     {
       "airlines": "MS",
@@ -499,11 +499,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 16680,
+          "taxes_minor_units": 16610,
           "trip_id": "3MYHwDrhaJajXEycibigwvFRl64"
         }
       ],
-      "updated_at": "2026-11-24T11:46:56.360012Z"
+      "updated_at": "2026-11-29T09:03:16.825187Z"
     },
     {
       "airlines": "MS",
@@ -549,7 +549,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 14560,
+          "taxes_minor_units": 14490,
           "trip_id": "3L1dwvlKpNPB92udzKfzst8sKNN"
         },
         {
@@ -585,7 +585,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 14560,
+          "taxes_minor_units": 14490,
           "trip_id": "3L1dwwuaggmG2xVKSgbIdYyDSwj"
         },
         {
@@ -621,11 +621,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 14560,
+          "taxes_minor_units": 14490,
           "trip_id": "3L1dwtTTKQWA5ZSpkLtKf5CPWWk"
         }
       ],
-      "updated_at": "2026-11-27T06:17:47.44008Z"
+      "updated_at": "2026-11-29T15:04:39.644797Z"
     },
     {
       "airlines": "UX",
@@ -725,7 +725,7 @@
           "trip_id": "3MiM1LTeqzkei3YvK51CuIiDl3U"
         }
       ],
-      "updated_at": "2026-11-28T04:41:01.436477Z"
+      "updated_at": "2026-11-29T07:57:02.29617Z"
     },
     {
       "airlines": "UX",
@@ -766,7 +766,7 @@
           "trip_id": "3MiRVNVipvr1R3rurJRc2Rvhh9X"
         }
       ],
-      "updated_at": "2026-11-28T02:03:44.108392Z"
+      "updated_at": "2026-11-29T10:17:38.783717Z"
     },
     {
       "airlines": "UX",
