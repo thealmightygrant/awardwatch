@@ -33,7 +33,7 @@
     ],
     "return_origins": "any Europe airport represented in Seats.aero regional cache"
   },
-  "generated_at": "2026-11-29T19:27:09.384124+00:00",
+  "generated_at": "2026-12-01T00:11:00.578800+00:00",
   "notes": [
     "The return is deliberately open-jaw: it can leave from a different European city after the UK portion.",
     "This watch requires at least two reported business-class seats in both directions.",
@@ -81,7 +81,7 @@
           "trip_id": "3MiRSmP60su1OdYXvRrZEp4q1Bt"
         }
       ],
-      "updated_at": "2026-11-28T02:03:23.123629Z"
+      "updated_at": "2026-11-30T06:29:38.407849Z"
     },
     {
       "airlines": "MS",
@@ -127,11 +127,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 18030,
+          "taxes_minor_units": 17920,
           "trip_id": "3L8KxnIDTCIvihp3W1x4EAIEnR6"
         }
       ],
-      "updated_at": "2026-11-25T21:55:34.803357Z"
+      "updated_at": "2026-12-01T00:07:30.931218Z"
     },
     {
       "airlines": "MS",
@@ -227,11 +227,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 13350,
+          "taxes_minor_units": 13270,
           "trip_id": "3L3aIA83m1oxdcIKjt1WgpaZGKg"
         }
       ],
-      "updated_at": "2026-11-25T17:37:48.219013Z"
+      "updated_at": "2026-11-30T06:57:30.213506Z"
     },
     {
       "airlines": "MS",
@@ -353,7 +353,7 @@
           "trip_id": "3M5Xg6h0YHc0u3CQLMKUkKT4Lte"
         }
       ],
-      "updated_at": "2026-11-28T02:55:19.186639Z"
+      "updated_at": "2026-11-30T09:44:57.652878Z"
     },
     {
       "airlines": "MS",
@@ -626,247 +626,6 @@
         }
       ],
       "updated_at": "2026-11-29T15:04:39.644797Z"
-    },
-    {
-      "airlines": "UX",
-      "availability_id": "3KR5iZ6mQaNEbtsgyRYMA0cg3Hi",
-      "date": "2027-10-02",
-      "destination": "JFK",
-      "direct": false,
-      "origin": "BCN",
-      "points": 91000,
-      "remaining_seats": 4,
-      "source": "flyingblue",
-      "trips": [
-        {
-          "arrives_at": "2027-10-02T17:45:00Z",
-          "cabin": "business",
-          "carriers": "UX, UX",
-          "departs_at": "2027-10-02T11:50:00Z",
-          "flight_numbers": "UX7706, UX91",
-          "mixed_cabin_pct": null,
-          "points": 91000,
-          "remaining_seats": 4,
-          "segments": [
-            {
-              "aircraft": "788",
-              "arrives_at": "2027-10-02T13:20:00Z",
-              "departs_at": "2027-10-02T11:50:00Z",
-              "destination": "MAD",
-              "fare_class": "W",
-              "flight_number": "UX7706",
-              "origin": "BCN"
-            },
-            {
-              "aircraft": "789",
-              "arrives_at": "2027-10-02T17:45:00Z",
-              "departs_at": "2027-10-02T15:35:00Z",
-              "destination": "JFK",
-              "fare_class": "W",
-              "flight_number": "UX91",
-              "origin": "MAD"
-            }
-          ],
-          "source": "flyingblue",
-          "stops": 1,
-          "tax_currency": "USD",
-          "tax_currency_symbol": null,
-          "taxes_minor_units": 8189,
-          "trip_id": "3MiRJrxCOAOxbMUPDiuaJ41zEVN"
-        }
-      ],
-      "updated_at": "2026-11-28T10:52:50.127547Z"
-    },
-    {
-      "airlines": "AF, UX",
-      "availability_id": "3KR5jCJzp9MpjnzPBvRG39rUytR",
-      "date": "2027-10-02",
-      "destination": "JFK",
-      "direct": false,
-      "origin": "LIS",
-      "points": 91500,
-      "remaining_seats": 6,
-      "source": "flyingblue",
-      "trips": [
-        {
-          "arrives_at": "2027-10-02T17:45:00Z",
-          "cabin": "business",
-          "carriers": "UX, UX",
-          "departs_at": "2027-10-02T11:35:00Z",
-          "flight_numbers": "UX1150, UX91",
-          "mixed_cabin_pct": null,
-          "points": 91500,
-          "remaining_seats": 2,
-          "segments": [
-            {
-              "aircraft": "73H",
-              "arrives_at": "2027-10-02T13:50:00Z",
-              "departs_at": "2027-10-02T11:35:00Z",
-              "destination": "MAD",
-              "fare_class": "W",
-              "flight_number": "UX1150",
-              "origin": "LIS"
-            },
-            {
-              "aircraft": "789",
-              "arrives_at": "2027-10-02T17:45:00Z",
-              "departs_at": "2027-10-02T15:35:00Z",
-              "destination": "JFK",
-              "fare_class": "W",
-              "flight_number": "UX91",
-              "origin": "MAD"
-            }
-          ],
-          "source": "flyingblue",
-          "stops": 1,
-          "tax_currency": "USD",
-          "tax_currency_symbol": null,
-          "taxes_minor_units": 8469,
-          "trip_id": "3MiM1LTeqzkei3YvK51CuIiDl3U"
-        }
-      ],
-      "updated_at": "2026-11-29T07:57:02.29617Z"
-    },
-    {
-      "airlines": "UX",
-      "availability_id": "3KTparL3TrLWIPb2TJqPXUlfiTm",
-      "date": "2027-10-03",
-      "destination": "JFK",
-      "direct": true,
-      "origin": "MAD",
-      "points": 79000,
-      "remaining_seats": 4,
-      "source": "flyingblue",
-      "trips": [
-        {
-          "arrives_at": "2027-10-03T17:45:00Z",
-          "cabin": "business",
-          "carriers": "UX",
-          "departs_at": "2027-10-03T15:35:00Z",
-          "flight_numbers": "UX91",
-          "mixed_cabin_pct": null,
-          "points": 79000,
-          "remaining_seats": 4,
-          "segments": [
-            {
-              "aircraft": "789",
-              "arrives_at": "2027-10-03T17:45:00Z",
-              "departs_at": "2027-10-03T15:35:00Z",
-              "destination": "JFK",
-              "fare_class": "W",
-              "flight_number": "UX91",
-              "origin": "MAD"
-            }
-          ],
-          "source": "flyingblue",
-          "stops": null,
-          "tax_currency": "USD",
-          "tax_currency_symbol": null,
-          "taxes_minor_units": 6989,
-          "trip_id": "3MiRVNVipvr1R3rurJRc2Rvhh9X"
-        }
-      ],
-      "updated_at": "2026-11-29T10:17:38.783717Z"
-    },
-    {
-      "airlines": "UX",
-      "availability_id": "3KTpaEmznshvDiuog6FVoOcuJMG",
-      "date": "2027-10-03",
-      "destination": "JFK",
-      "direct": false,
-      "origin": "BCN",
-      "points": 91000,
-      "remaining_seats": 4,
-      "source": "flyingblue",
-      "trips": [
-        {
-          "arrives_at": "2027-10-03T17:45:00Z",
-          "cabin": "business",
-          "carriers": "UX, UX",
-          "departs_at": "2027-10-03T11:50:00Z",
-          "flight_numbers": "UX7706, UX91",
-          "mixed_cabin_pct": null,
-          "points": 91000,
-          "remaining_seats": 4,
-          "segments": [
-            {
-              "aircraft": "788",
-              "arrives_at": "2027-10-03T13:20:00Z",
-              "departs_at": "2027-10-03T11:50:00Z",
-              "destination": "MAD",
-              "fare_class": "W",
-              "flight_number": "UX7706",
-              "origin": "BCN"
-            },
-            {
-              "aircraft": "789",
-              "arrives_at": "2027-10-03T17:45:00Z",
-              "departs_at": "2027-10-03T15:35:00Z",
-              "destination": "JFK",
-              "fare_class": "W",
-              "flight_number": "UX91",
-              "origin": "MAD"
-            }
-          ],
-          "source": "flyingblue",
-          "stops": 1,
-          "tax_currency": "USD",
-          "tax_currency_symbol": null,
-          "taxes_minor_units": 8189,
-          "trip_id": "3MiRJIV8BSYC2okDnKGbo0XKJ2J"
-        }
-      ],
-      "updated_at": "2026-11-28T10:52:51.739837Z"
-    },
-    {
-      "airlines": "UX",
-      "availability_id": "3KTpaomycj5qBfTi8ajnzXqQzap",
-      "date": "2027-10-03",
-      "destination": "JFK",
-      "direct": false,
-      "origin": "LIS",
-      "points": 91500,
-      "remaining_seats": 2,
-      "source": "flyingblue",
-      "trips": [
-        {
-          "arrives_at": "2027-10-03T17:45:00Z",
-          "cabin": "business",
-          "carriers": "UX, UX",
-          "departs_at": "2027-10-03T11:35:00Z",
-          "flight_numbers": "UX1150, UX91",
-          "mixed_cabin_pct": null,
-          "points": 91500,
-          "remaining_seats": 2,
-          "segments": [
-            {
-              "aircraft": "73H",
-              "arrives_at": "2027-10-03T13:50:00Z",
-              "departs_at": "2027-10-03T11:35:00Z",
-              "destination": "MAD",
-              "fare_class": "W",
-              "flight_number": "UX1150",
-              "origin": "LIS"
-            },
-            {
-              "aircraft": "789",
-              "arrives_at": "2027-10-03T17:45:00Z",
-              "departs_at": "2027-10-03T15:35:00Z",
-              "destination": "JFK",
-              "fare_class": "W",
-              "flight_number": "UX91",
-              "origin": "MAD"
-            }
-          ],
-          "source": "flyingblue",
-          "stops": 1,
-          "tax_currency": "USD",
-          "tax_currency_symbol": null,
-          "taxes_minor_units": 8469,
-          "trip_id": "3MiM1NQpLz7EcIUG1gtkV3uOzz1"
-        }
-      ],
-      "updated_at": "2026-11-28T04:41:01.316481Z"
     }
   ],
   "source": "Seats.aero cached availability",
