@@ -33,7 +33,7 @@
     ],
     "return_origins": "any Europe airport represented in Seats.aero regional cache"
   },
-  "generated_at": "2026-12-02T09:10:53.272207+00:00",
+  "generated_at": "2026-12-03T13:37:28.859629+00:00",
   "notes": [
     "The return is deliberately open-jaw: it can leave from a different European city after the UK portion.",
     "This watch requires at least two reported business-class seats in both directions.",
@@ -236,7 +236,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15140,
+          "taxes_minor_units": 15150,
           "trip_id": "3MiXmPcFhxUva5E1iAY0Xvxy8tW"
         },
         {
@@ -272,7 +272,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15140,
+          "taxes_minor_units": 15150,
           "trip_id": "3LrD6eVsjWwa11VSticZOVAx89J"
         },
         {
@@ -308,11 +308,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15140,
+          "taxes_minor_units": 15150,
           "trip_id": "3M5Xg6h0YHc0u3CQLMKUkKT4Lte"
         }
       ],
-      "updated_at": "2026-11-30T09:44:57.652878Z"
+      "updated_at": "2026-12-02T18:03:58.898473Z"
     },
     {
       "airlines": "MS",
@@ -408,11 +408,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 17870,
+          "taxes_minor_units": 17860,
           "trip_id": "3KqRd7U5tcVRlyhjbH7kSZbl30f"
         }
       ],
-      "updated_at": "2026-11-28T22:34:36.207466Z"
+      "updated_at": "2026-12-03T12:27:13.810823Z"
     },
     {
       "airlines": "MS",
@@ -515,42 +515,6 @@
           "arrives_at": "2027-10-03T10:25:00Z",
           "cabin": "business",
           "carriers": "MS",
-          "departs_at": "2027-10-02T14:00:00Z",
-          "flight_numbers": "MS738, MS985",
-          "mixed_cabin_pct": null,
-          "points": 90000,
-          "remaining_seats": 2,
-          "segments": [
-            {
-              "aircraft": "7M8",
-              "arrives_at": "2027-10-02T16:20:00Z",
-              "departs_at": "2027-10-02T14:00:00Z",
-              "destination": "CAI",
-              "fare_class": "I",
-              "flight_number": "MS738",
-              "origin": "IST"
-            },
-            {
-              "aircraft": "789",
-              "arrives_at": "2027-10-03T10:25:00Z",
-              "departs_at": "2027-10-03T05:50:00Z",
-              "destination": "JFK",
-              "fare_class": "I",
-              "flight_number": "MS985",
-              "origin": "CAI"
-            }
-          ],
-          "source": "aeroplan",
-          "stops": 1,
-          "tax_currency": "CAD",
-          "tax_currency_symbol": "$",
-          "taxes_minor_units": 14510,
-          "trip_id": "3L1dwtTTKQWA5ZSpkLtKf5CPWWk"
-        },
-        {
-          "arrives_at": "2027-10-03T10:25:00Z",
-          "cabin": "business",
-          "carriers": "MS",
           "departs_at": "2027-10-02T03:50:00Z",
           "flight_numbers": "MS746, MS985",
           "mixed_cabin_pct": null,
@@ -582,9 +546,127 @@
           "tax_currency_symbol": "$",
           "taxes_minor_units": 14510,
           "trip_id": "3L1dwvlKpNPB92udzKfzst8sKNN"
+        },
+        {
+          "arrives_at": "2027-10-03T10:25:00Z",
+          "cabin": "business",
+          "carriers": "MS",
+          "departs_at": "2027-10-02T14:00:00Z",
+          "flight_numbers": "MS738, MS985",
+          "mixed_cabin_pct": null,
+          "points": 90000,
+          "remaining_seats": 2,
+          "segments": [
+            {
+              "aircraft": "7M8",
+              "arrives_at": "2027-10-02T16:20:00Z",
+              "departs_at": "2027-10-02T14:00:00Z",
+              "destination": "CAI",
+              "fare_class": "I",
+              "flight_number": "MS738",
+              "origin": "IST"
+            },
+            {
+              "aircraft": "789",
+              "arrives_at": "2027-10-03T10:25:00Z",
+              "departs_at": "2027-10-03T05:50:00Z",
+              "destination": "JFK",
+              "fare_class": "I",
+              "flight_number": "MS985",
+              "origin": "CAI"
+            }
+          ],
+          "source": "aeroplan",
+          "stops": 1,
+          "tax_currency": "CAD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 14510,
+          "trip_id": "3L1dwtTTKQWA5ZSpkLtKf5CPWWk"
         }
       ],
-      "updated_at": "2026-12-01T10:36:44.127526Z"
+      "updated_at": "2026-12-02T16:53:27.016704Z"
+    },
+    {
+      "airlines": "DL",
+      "availability_id": "3KYmmO7ZZwIfTbcgY10JsMdAKdr",
+      "date": "2027-10-04",
+      "destination": "JFK",
+      "direct": true,
+      "origin": "DUB",
+      "points": 62500,
+      "remaining_seats": 7,
+      "source": "flyingblue",
+      "trips": [
+        {
+          "arrives_at": "2027-10-04T15:55:00Z",
+          "cabin": "business",
+          "carriers": "DL",
+          "departs_at": "2027-10-04T13:15:00Z",
+          "flight_numbers": "DL45",
+          "mixed_cabin_pct": null,
+          "points": 62500,
+          "remaining_seats": 7,
+          "segments": [
+            {
+              "aircraft": "76W",
+              "arrives_at": "2027-10-04T15:55:00Z",
+              "departs_at": "2027-10-04T13:15:00Z",
+              "destination": "JFK",
+              "fare_class": "O",
+              "flight_number": "DL45",
+              "origin": "DUB"
+            }
+          ],
+          "source": "flyingblue",
+          "stops": null,
+          "tax_currency": "USD",
+          "tax_currency_symbol": null,
+          "taxes_minor_units": 33119,
+          "trip_id": "3Mvz8TwDJrhIKcjPPyFT7yGyieV"
+        }
+      ],
+      "updated_at": "2026-12-02T21:07:49.240587Z"
+    },
+    {
+      "airlines": "DL",
+      "availability_id": "3KYcORWPnDtvOjBayOlndaFvgcV",
+      "date": "2027-10-04",
+      "destination": "JFK",
+      "direct": true,
+      "origin": "BER",
+      "points": 78000,
+      "remaining_seats": 7,
+      "source": "flyingblue",
+      "trips": [
+        {
+          "arrives_at": "2027-10-04T12:50:00Z",
+          "cabin": "business",
+          "carriers": "DL",
+          "departs_at": "2027-10-04T09:50:00Z",
+          "flight_numbers": "DL315",
+          "mixed_cabin_pct": null,
+          "points": 78000,
+          "remaining_seats": 7,
+          "segments": [
+            {
+              "aircraft": "76W",
+              "arrives_at": "2027-10-04T12:50:00Z",
+              "departs_at": "2027-10-04T09:50:00Z",
+              "destination": "JFK",
+              "fare_class": "O",
+              "flight_number": "DL315",
+              "origin": "BER"
+            }
+          ],
+          "source": "flyingblue",
+          "stops": null,
+          "tax_currency": "USD",
+          "tax_currency_symbol": null,
+          "taxes_minor_units": 38979,
+          "trip_id": "3Mvhk7jm0c2PTIwBsx3h145LYGp"
+        }
+      ],
+      "updated_at": "2026-12-02T23:26:36.587989Z"
     }
   ],
   "source": "Seats.aero cached availability",
