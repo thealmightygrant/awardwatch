@@ -33,7 +33,7 @@
     ],
     "return_origins": "any Europe airport represented in Seats.aero regional cache"
   },
-  "generated_at": "2026-12-03T13:37:28.859629+00:00",
+  "generated_at": "2026-12-04T19:48:35.196818+00:00",
   "notes": [
     "The return is deliberately open-jaw: it can leave from a different European city after the UK portion.",
     "This watch requires at least two reported business-class seats in both directions.",
@@ -358,11 +358,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 21850,
+          "taxes_minor_units": 21760,
           "trip_id": "3KqQRmokPxIkm6lNMoAjBqn4edW"
         }
       ],
-      "updated_at": "2026-12-01T07:19:57.374962Z"
+      "updated_at": "2026-12-04T08:24:03.176869Z"
     },
     {
       "airlines": "MS",
@@ -458,11 +458,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 16610,
+          "taxes_minor_units": 16590,
           "trip_id": "3MYHwDrhaJajXEycibigwvFRl64"
         }
       ],
-      "updated_at": "2026-11-29T09:03:16.825187Z"
+      "updated_at": "2026-12-03T20:21:32.498095Z"
     },
     {
       "airlines": "MS",
@@ -585,88 +585,6 @@
         }
       ],
       "updated_at": "2026-12-02T16:53:27.016704Z"
-    },
-    {
-      "airlines": "DL",
-      "availability_id": "3KYmmO7ZZwIfTbcgY10JsMdAKdr",
-      "date": "2027-10-04",
-      "destination": "JFK",
-      "direct": true,
-      "origin": "DUB",
-      "points": 62500,
-      "remaining_seats": 7,
-      "source": "flyingblue",
-      "trips": [
-        {
-          "arrives_at": "2027-10-04T15:55:00Z",
-          "cabin": "business",
-          "carriers": "DL",
-          "departs_at": "2027-10-04T13:15:00Z",
-          "flight_numbers": "DL45",
-          "mixed_cabin_pct": null,
-          "points": 62500,
-          "remaining_seats": 7,
-          "segments": [
-            {
-              "aircraft": "76W",
-              "arrives_at": "2027-10-04T15:55:00Z",
-              "departs_at": "2027-10-04T13:15:00Z",
-              "destination": "JFK",
-              "fare_class": "O",
-              "flight_number": "DL45",
-              "origin": "DUB"
-            }
-          ],
-          "source": "flyingblue",
-          "stops": null,
-          "tax_currency": "USD",
-          "tax_currency_symbol": null,
-          "taxes_minor_units": 33119,
-          "trip_id": "3Mvz8TwDJrhIKcjPPyFT7yGyieV"
-        }
-      ],
-      "updated_at": "2026-12-02T21:07:49.240587Z"
-    },
-    {
-      "airlines": "DL",
-      "availability_id": "3KYcORWPnDtvOjBayOlndaFvgcV",
-      "date": "2027-10-04",
-      "destination": "JFK",
-      "direct": true,
-      "origin": "BER",
-      "points": 78000,
-      "remaining_seats": 7,
-      "source": "flyingblue",
-      "trips": [
-        {
-          "arrives_at": "2027-10-04T12:50:00Z",
-          "cabin": "business",
-          "carriers": "DL",
-          "departs_at": "2027-10-04T09:50:00Z",
-          "flight_numbers": "DL315",
-          "mixed_cabin_pct": null,
-          "points": 78000,
-          "remaining_seats": 7,
-          "segments": [
-            {
-              "aircraft": "76W",
-              "arrives_at": "2027-10-04T12:50:00Z",
-              "departs_at": "2027-10-04T09:50:00Z",
-              "destination": "JFK",
-              "fare_class": "O",
-              "flight_number": "DL315",
-              "origin": "BER"
-            }
-          ],
-          "source": "flyingblue",
-          "stops": null,
-          "tax_currency": "USD",
-          "tax_currency_symbol": null,
-          "taxes_minor_units": 38979,
-          "trip_id": "3Mvhk7jm0c2PTIwBsx3h145LYGp"
-        }
-      ],
-      "updated_at": "2026-12-02T23:26:36.587989Z"
     }
   ],
   "source": "Seats.aero cached availability",
