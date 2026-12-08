@@ -55,11 +55,11 @@
           "destination": "SJO",
           "destination_region": "wildlife-target-or-gateway",
           "direct": false,
-          "effective_cost": 76600,
+          "effective_cost": 78200,
           "funding": "United miles",
           "origin": "DEN",
           "program": "United MileagePlus",
-          "program_points": 76600,
+          "program_points": 78200,
           "remaining_seats": 9,
           "seat_count_reliable": true,
           "source": "united",
@@ -71,10 +71,10 @@
               "cabin_rule": "verified_segments",
               "carriers": "UA, UA",
               "departs_at": "2026-12-29T20:57:00Z",
-              "effective_cost": 38000,
+              "effective_cost": 39400,
               "flight_numbers": "UA361, UA1135",
               "mixed_cabin_pct": null,
-              "program_points": 38000,
+              "program_points": 39400,
               "remaining_seats": 9,
               "segments": [
                 {
@@ -116,35 +116,35 @@
             },
             {
               "approx_amex_mr": null,
-              "arrives_at": "2026-12-29T22:32:00Z",
+              "arrives_at": "2026-12-29T20:39:00Z",
               "cabin": "economy",
               "cabin_rule": "verified_segments",
               "carriers": "UA, UA",
-              "departs_at": "2026-12-29T09:52:00Z",
-              "effective_cost": 41400,
-              "flight_numbers": "UA1241, UA1660",
+              "departs_at": "2026-12-29T05:00:00Z",
+              "effective_cost": 39600,
+              "flight_numbers": "UA320, UA1280",
               "mixed_cabin_pct": null,
-              "program_points": 41400,
+              "program_points": 39600,
               "remaining_seats": 9,
               "segments": [
                 {
-                  "aircraft": "32Q",
-                  "arrives_at": "2026-12-29T13:25:00Z",
+                  "aircraft": "753",
+                  "arrives_at": "2026-12-29T08:27:00Z",
                   "cabin": "economy",
-                  "departs_at": "2026-12-29T09:52:00Z",
+                  "departs_at": "2026-12-29T05:00:00Z",
                   "destination": "IAH",
                   "fare_class": "YN",
-                  "flight_number": "UA1241",
+                  "flight_number": "UA320",
                   "origin": "DEN"
                 },
                 {
                   "aircraft": "738",
-                  "arrives_at": "2026-12-29T22:32:00Z",
+                  "arrives_at": "2026-12-29T20:39:00Z",
                   "cabin": "economy",
-                  "departs_at": "2026-12-29T18:50:00Z",
+                  "departs_at": "2026-12-29T16:57:00Z",
                   "destination": "SJO",
                   "fare_class": "YN",
-                  "flight_number": "UA1660",
+                  "flight_number": "UA1280",
                   "origin": "IAH"
                 }
               ],
@@ -152,11 +152,11 @@
               "tax_currency": "USD",
               "tax_currency_symbol": "$",
               "taxes_minor_units": 2468,
-              "trip_id": "3IBobKLhBKxhAqQLdynP48nZANw",
+              "trip_id": "3F5UpXz9CoF75zoZ0JEcFPuBUVb",
               "verified_segment_cabins": [
                 {
                   "cabin": "economy",
-                  "hours": 3.55
+                  "hours": 3.45
                 },
                 {
                   "cabin": "economy",
@@ -166,51 +166,51 @@
             },
             {
               "approx_amex_mr": null,
-              "arrives_at": "2026-12-29T22:32:00Z",
+              "arrives_at": "2026-12-30T13:00:00Z",
               "cabin": "economy",
               "cabin_rule": "verified_segments",
               "carriers": "UA, UA",
-              "departs_at": "2026-12-29T11:35:00Z",
-              "effective_cost": 42600,
-              "flight_numbers": "UA1599, UA1660",
+              "departs_at": "2026-12-29T23:59:00Z",
+              "effective_cost": 42800,
+              "flight_numbers": "UA1924, UA2052",
               "mixed_cabin_pct": null,
-              "program_points": 42600,
+              "program_points": 42800,
               "remaining_seats": 9,
               "segments": [
                 {
-                  "aircraft": "32Q",
-                  "arrives_at": "2026-12-29T15:08:00Z",
+                  "aircraft": "753",
+                  "arrives_at": "2026-12-30T05:19:00Z",
                   "cabin": "economy",
-                  "departs_at": "2026-12-29T11:35:00Z",
-                  "destination": "IAH",
+                  "departs_at": "2026-12-29T23:59:00Z",
+                  "destination": "IAD",
                   "fare_class": "YN",
-                  "flight_number": "UA1599",
+                  "flight_number": "UA1924",
                   "origin": "DEN"
                 },
                 {
-                  "aircraft": "738",
-                  "arrives_at": "2026-12-29T22:32:00Z",
+                  "aircraft": "7M8",
+                  "arrives_at": "2026-12-30T13:00:00Z",
                   "cabin": "economy",
-                  "departs_at": "2026-12-29T18:50:00Z",
+                  "departs_at": "2026-12-30T08:59:00Z",
                   "destination": "SJO",
                   "fare_class": "YN",
-                  "flight_number": "UA1660",
-                  "origin": "IAH"
+                  "flight_number": "UA2052",
+                  "origin": "IAD"
                 }
               ],
               "stops": 1,
               "tax_currency": "USD",
               "tax_currency_symbol": "$",
               "taxes_minor_units": 2468,
-              "trip_id": "3IBobKqgnBOMvhzkiGWSFEbhG3A",
+              "trip_id": "3GNfahytqVTOZNyRyU7VRhpJ2Ke",
               "verified_segment_cabins": [
                 {
                   "cabin": "economy",
-                  "hours": 3.55
+                  "hours": 5.33
                 },
                 {
                   "cabin": "economy",
-                  "hours": 3.7
+                  "hours": 4.02
                 }
               ]
             },
@@ -221,10 +221,10 @@
               "cabin_rule": "verified_segments",
               "carriers": "UA, UA",
               "departs_at": "2026-12-29T07:44:00Z",
-              "effective_cost": 42600,
+              "effective_cost": 44400,
               "flight_numbers": "UA1720, UA1660",
               "mixed_cabin_pct": null,
-              "program_points": 42600,
+              "program_points": 44400,
               "remaining_seats": 9,
               "segments": [
                 {
@@ -266,35 +266,35 @@
             },
             {
               "approx_amex_mr": null,
-              "arrives_at": "2026-12-29T22:32:00Z",
+              "arrives_at": "2026-12-29T20:39:00Z",
               "cabin": "economy",
               "cabin_rule": "verified_segments",
               "carriers": "UA, UA",
-              "departs_at": "2026-12-29T13:25:00Z",
-              "effective_cost": 42600,
-              "flight_numbers": "UA1829, UA1660",
+              "departs_at": "2026-12-29T07:44:00Z",
+              "effective_cost": 44400,
+              "flight_numbers": "UA1720, UA1280",
               "mixed_cabin_pct": null,
-              "program_points": 42600,
+              "program_points": 44400,
               "remaining_seats": 9,
               "segments": [
                 {
-                  "aircraft": "753",
-                  "arrives_at": "2026-12-29T16:54:00Z",
+                  "aircraft": "777",
+                  "arrives_at": "2026-12-29T11:09:00Z",
                   "cabin": "economy",
-                  "departs_at": "2026-12-29T13:25:00Z",
+                  "departs_at": "2026-12-29T07:44:00Z",
                   "destination": "IAH",
                   "fare_class": "YN",
-                  "flight_number": "UA1829",
+                  "flight_number": "UA1720",
                   "origin": "DEN"
                 },
                 {
                   "aircraft": "738",
-                  "arrives_at": "2026-12-29T22:32:00Z",
+                  "arrives_at": "2026-12-29T20:39:00Z",
                   "cabin": "economy",
-                  "departs_at": "2026-12-29T18:50:00Z",
+                  "departs_at": "2026-12-29T16:57:00Z",
                   "destination": "SJO",
                   "fare_class": "YN",
-                  "flight_number": "UA1660",
+                  "flight_number": "UA1280",
                   "origin": "IAH"
                 }
               ],
@@ -302,11 +302,11 @@
               "tax_currency": "USD",
               "tax_currency_symbol": "$",
               "taxes_minor_units": 2468,
-              "trip_id": "3GNfasH9KCptCh9a44iWVmIPi6T",
+              "trip_id": "3IBobMw9PwGH0m9VZet4w5HqFeS",
               "verified_segment_cabins": [
                 {
                   "cabin": "economy",
-                  "hours": 3.48
+                  "hours": 3.42
                 },
                 {
                   "cabin": "economy",
@@ -315,7 +315,7 @@
               ]
             }
           ],
-          "updated_at": "2026-12-05T22:48:10.257088Z"
+          "updated_at": "2026-12-08T05:37:12.469563Z"
         }
       ],
       "return_options": [
@@ -394,7 +394,7 @@
     }
   ],
   "destinations_with_matching_two_seat_return": 1,
-  "generated_at": "2026-12-08T00:38:20.252137+00:00",
+  "generated_at": "2026-12-08T22:29:45.000670+00:00",
   "notes": [
     "Uses Seats.aero cached availability, not live airline search.",
     "For AmEx-transferable programs, the <100k threshold is applied to approximate Membership Rewards required after the standard transfer ratio; United uses United miles.",
