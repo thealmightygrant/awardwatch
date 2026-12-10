@@ -33,7 +33,7 @@
     ],
     "return_origins": "any Europe airport represented in Seats.aero regional cache"
   },
-  "generated_at": "2026-12-08T22:29:46.332458+00:00",
+  "generated_at": "2026-12-10T01:36:33.380885+00:00",
   "notes": [
     "The return is deliberately open-jaw: it can leave from a different European city after the UK portion.",
     "This watch requires at least two reported business-class seats in both directions.",
@@ -86,11 +86,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 17960,
+          "taxes_minor_units": 17920,
           "trip_id": "3L8KxnIDTCIvihp3W1x4EAIEnR6"
         }
       ],
-      "updated_at": "2026-12-05T10:45:16.722734Z"
+      "updated_at": "2026-12-09T06:41:17.614328Z"
     },
     {
       "airlines": "MS",
@@ -186,11 +186,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 13260,
+          "taxes_minor_units": 13230,
           "trip_id": "3L3aIA83m1oxdcIKjt1WgpaZGKg"
         }
       ],
-      "updated_at": "2026-12-04T21:05:29.812972Z"
+      "updated_at": "2026-12-09T02:24:03.884263Z"
     },
     {
       "airlines": "MS",
@@ -236,7 +236,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15120,
+          "taxes_minor_units": 15090,
           "trip_id": "3LrD6eVsjWwa11VSticZOVAx89J"
         },
         {
@@ -272,7 +272,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15120,
+          "taxes_minor_units": 15090,
           "trip_id": "3MiXmPcFhxUva5E1iAY0Xvxy8tW"
         },
         {
@@ -308,11 +308,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15120,
+          "taxes_minor_units": 15090,
           "trip_id": "3M5Xg6h0YHc0u3CQLMKUkKT4Lte"
         }
       ],
-      "updated_at": "2026-12-07T14:24:36.675559Z"
+      "updated_at": "2026-12-09T07:43:34.740507Z"
     },
     {
       "airlines": "MS",
