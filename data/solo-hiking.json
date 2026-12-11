@@ -2,11 +2,137 @@
   "candidate_count": 12,
   "candidates": [
     {
+      "airlines": "AC",
+      "approx_amex_mr": 40000,
+      "availability_id": "3888V0ho0tfsIalRDraix8kgBGt",
+      "business_available": true,
+      "date": "2026-12-31",
+      "destination": "YVR",
+      "destination_region": "targeted-non-Europe-hiking",
+      "direct": true,
+      "effective_cost": 40000,
+      "funding": "AmEx Membership Rewards",
+      "origin": "EWR",
+      "program": "Air Canada Aeroplan",
+      "program_points": 39718,
+      "remaining_seats": 3,
+      "seat_count_reliable": true,
+      "source": "aeroplan",
+      "trips": [
+        {
+          "approx_amex_mr": 40000,
+          "arrives_at": "2026-12-31T22:11:00Z",
+          "cabin": "business",
+          "carriers": "AC",
+          "departs_at": "2026-12-31T18:15:00Z",
+          "effective_cost": 40000,
+          "flight_numbers": "AC549",
+          "mixed_cabin_pct": null,
+          "program_points": 39718,
+          "remaining_seats": 1,
+          "seat_count_reliable": true,
+          "segments": [
+            {
+              "aircraft": "789",
+              "arrives_at": "2026-12-31T22:11:00Z",
+              "departs_at": "2026-12-31T18:15:00Z",
+              "destination": "YVR",
+              "fare_class": "I",
+              "flight_number": "AC549",
+              "origin": "EWR"
+            }
+          ],
+          "stops": null,
+          "tax_currency": "CAD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 4140,
+          "trip_id": "3Ft12WzPGUQA7YSqAZDGlbWC6Us"
+        },
+        {
+          "approx_amex_mr": 77000,
+          "arrives_at": "2027-01-01T06:33:00Z",
+          "cabin": "business",
+          "carriers": "AC",
+          "departs_at": "2026-12-31T16:00:00Z",
+          "effective_cost": 77000,
+          "flight_numbers": "AC585, AC8063",
+          "mixed_cabin_pct": null,
+          "program_points": 76333,
+          "remaining_seats": 2,
+          "seat_count_reliable": true,
+          "segments": [
+            {
+              "aircraft": "223",
+              "arrives_at": "2026-12-31T20:17:00Z",
+              "departs_at": "2026-12-31T16:00:00Z",
+              "destination": "YYC",
+              "fare_class": "P",
+              "flight_number": "AC585",
+              "origin": "EWR"
+            },
+            {
+              "aircraft": "CR9",
+              "arrives_at": "2027-01-01T06:33:00Z",
+              "departs_at": "2027-01-01T05:50:00Z",
+              "destination": "YVR",
+              "fare_class": "I",
+              "flight_number": "AC8063",
+              "origin": "YYC"
+            }
+          ],
+          "stops": 1,
+          "tax_currency": "CAD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 9334,
+          "trip_id": "3IxJOinRHXeR04K2W0YAsQwQThn"
+        },
+        {
+          "approx_amex_mr": 89000,
+          "arrives_at": "2027-01-01T07:37:00Z",
+          "cabin": "business",
+          "carriers": "AC",
+          "departs_at": "2026-12-31T16:00:00Z",
+          "effective_cost": 89000,
+          "flight_numbers": "AC585, AC201",
+          "mixed_cabin_pct": null,
+          "program_points": 88427,
+          "remaining_seats": 3,
+          "seat_count_reliable": true,
+          "segments": [
+            {
+              "aircraft": "223",
+              "arrives_at": "2026-12-31T20:17:00Z",
+              "departs_at": "2026-12-31T16:00:00Z",
+              "destination": "YYC",
+              "fare_class": "P",
+              "flight_number": "AC585",
+              "origin": "EWR"
+            },
+            {
+              "aircraft": "321",
+              "arrives_at": "2027-01-01T07:37:00Z",
+              "departs_at": "2027-01-01T06:45:00Z",
+              "destination": "YVR",
+              "fare_class": "P",
+              "flight_number": "AC201",
+              "origin": "YYC"
+            }
+          ],
+          "stops": 1,
+          "tax_currency": "CAD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 9334,
+          "trip_id": "3JWmGV4uyMB6kPAeYlv4sJ324Py"
+        }
+      ],
+      "updated_at": "2026-12-11T02:07:46.104474Z"
+    },
+    {
       "airlines": "AV",
       "approx_amex_mr": 46000,
-      "availability_id": "3JQCqfearZ6YipCatgYraKMP2JH",
+      "availability_id": "3JQCr1YIpMwLQLDXpGQaU9Wwf2U",
       "business_available": true,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "destination": "UIO",
       "destination_region": "targeted-non-Europe-hiking",
       "direct": false,
@@ -21,12 +147,12 @@
       "trips": [
         {
           "approx_amex_mr": 46000,
-          "arrives_at": "2026-12-11T16:05:00Z",
+          "arrives_at": "2026-12-14T16:05:00Z",
           "cabin": "business",
           "carriers": "AV",
-          "departs_at": "2026-12-11T03:55:00Z",
+          "departs_at": "2026-12-14T01:15:00Z",
           "effective_cost": 46000,
-          "flight_numbers": "AV7395, AV1633",
+          "flight_numbers": "AV7393, AV1633",
           "mixed_cabin_pct": null,
           "program_points": 45590,
           "remaining_seats": 5,
@@ -34,17 +160,17 @@
           "segments": [
             {
               "aircraft": "32N",
-              "arrives_at": "2026-12-11T10:45:00Z",
-              "departs_at": "2026-12-11T03:55:00Z",
+              "arrives_at": "2026-12-14T08:00:00Z",
+              "departs_at": "2026-12-14T01:15:00Z",
               "destination": "GYE",
               "fare_class": "I",
-              "flight_number": "AV7395",
+              "flight_number": "AV7393",
               "origin": "JFK"
             },
             {
-              "aircraft": "32N",
-              "arrives_at": "2026-12-11T16:05:00Z",
-              "departs_at": "2026-12-11T15:15:00Z",
+              "aircraft": "320",
+              "arrives_at": "2026-12-14T16:05:00Z",
+              "departs_at": "2026-12-14T15:15:00Z",
               "destination": "UIO",
               "fare_class": "I",
               "flight_number": "AV1633",
@@ -55,16 +181,16 @@
           "tax_currency": "USD",
           "tax_currency_symbol": "$",
           "taxes_minor_units": 4766,
-          "trip_id": "3MntFeQnVcuXqHIUX63dCTkv72h"
+          "trip_id": "3N1sQ8A5LxMw282wc6UveTUClQH"
         },
         {
           "approx_amex_mr": 46000,
-          "arrives_at": "2026-12-11T15:10:00Z",
+          "arrives_at": "2026-12-14T12:55:00Z",
           "cabin": "business",
           "carriers": "AV",
-          "departs_at": "2026-12-11T03:55:00Z",
+          "departs_at": "2026-12-14T01:15:00Z",
           "effective_cost": 46000,
-          "flight_numbers": "AV7395, AV1625",
+          "flight_numbers": "AV7393, AV1677",
           "mixed_cabin_pct": null,
           "program_points": 45590,
           "remaining_seats": 5,
@@ -72,20 +198,20 @@
           "segments": [
             {
               "aircraft": "32N",
-              "arrives_at": "2026-12-11T10:45:00Z",
-              "departs_at": "2026-12-11T03:55:00Z",
+              "arrives_at": "2026-12-14T08:00:00Z",
+              "departs_at": "2026-12-14T01:15:00Z",
               "destination": "GYE",
               "fare_class": "I",
-              "flight_number": "AV7395",
+              "flight_number": "AV7393",
               "origin": "JFK"
             },
             {
-              "aircraft": "320",
-              "arrives_at": "2026-12-11T15:10:00Z",
-              "departs_at": "2026-12-11T14:15:00Z",
+              "aircraft": "32N",
+              "arrives_at": "2026-12-14T12:55:00Z",
+              "departs_at": "2026-12-14T12:00:00Z",
               "destination": "UIO",
               "fare_class": "I",
-              "flight_number": "AV1625",
+              "flight_number": "AV1677",
               "origin": "GYE"
             }
           ],
@@ -93,25 +219,25 @@
           "tax_currency": "USD",
           "tax_currency_symbol": "$",
           "taxes_minor_units": 4766,
-          "trip_id": "3MntFbRim7mfMyCvhRXbHg83z9u"
+          "trip_id": "3N1sQ8diBTNMkTIUlttMI7yuOKN"
         },
         {
           "approx_amex_mr": 46000,
-          "arrives_at": "2026-12-11T16:00:00Z",
+          "arrives_at": "2026-12-14T16:05:00Z",
           "cabin": "business",
           "carriers": "AV",
-          "departs_at": "2026-12-11T03:55:00Z",
+          "departs_at": "2026-12-14T03:55:00Z",
           "effective_cost": 46000,
-          "flight_numbers": "AV7395, AV1631",
+          "flight_numbers": "AV7395, AV1633",
           "mixed_cabin_pct": null,
           "program_points": 45590,
-          "remaining_seats": 5,
+          "remaining_seats": 4,
           "seat_count_reliable": false,
           "segments": [
             {
               "aircraft": "32N",
-              "arrives_at": "2026-12-11T10:45:00Z",
-              "departs_at": "2026-12-11T03:55:00Z",
+              "arrives_at": "2026-12-14T10:45:00Z",
+              "departs_at": "2026-12-14T03:55:00Z",
               "destination": "GYE",
               "fare_class": "I",
               "flight_number": "AV7395",
@@ -119,11 +245,11 @@
             },
             {
               "aircraft": "320",
-              "arrives_at": "2026-12-11T16:00:00Z",
-              "departs_at": "2026-12-11T15:05:00Z",
+              "arrives_at": "2026-12-14T16:05:00Z",
+              "departs_at": "2026-12-14T15:15:00Z",
               "destination": "UIO",
               "fare_class": "I",
-              "flight_number": "AV1631",
+              "flight_number": "AV1633",
               "origin": "GYE"
             }
           ],
@@ -131,67 +257,346 @@
           "tax_currency": "USD",
           "tax_currency_symbol": "$",
           "taxes_minor_units": 4766,
-          "trip_id": "3MntFc0kZ6MTvWqYN4AzRPciFl3"
+          "trip_id": "3N1sQ7YbLhSXMrnndlz86lZCdZK"
         }
       ],
-      "updated_at": "2026-12-06T23:56:22.900596Z"
+      "updated_at": "2026-12-11T00:24:28.735351Z"
     },
     {
-      "airlines": "LA",
+      "airlines": "AC, AV, UA",
       "approx_amex_mr": 50000,
-      "availability_id": "398vqP6ZCiTVUWMVVVAIiBlnBHK",
+      "availability_id": "3888g2yNFysyYabLNiuJD3ydp87",
       "business_available": true,
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "destination": "LIM",
       "destination_region": "targeted-non-Europe-hiking",
-      "direct": true,
+      "direct": false,
       "effective_cost": 50000,
       "funding": "AmEx Membership Rewards",
-      "origin": "JFK",
-      "program": "Virgin Atlantic Flying Club",
+      "origin": "EWR",
+      "program": "Air Canada Aeroplan",
       "program_points": 50000,
       "remaining_seats": 1,
       "seat_count_reliable": true,
-      "source": "virginatlantic",
+      "source": "aeroplan",
       "trips": [
         {
           "approx_amex_mr": 50000,
-          "arrives_at": "2026-12-30T21:00:00Z",
+          "arrives_at": "2027-01-02T03:40:00Z",
           "cabin": "business",
-          "carriers": "LA",
-          "departs_at": "2026-12-30T12:50:00Z",
+          "carriers": "AV, UA",
+          "departs_at": "2026-12-31T18:29:00Z",
           "effective_cost": 50000,
-          "flight_numbers": "LA2691",
+          "flight_numbers": "UA1425, AV429",
           "mixed_cabin_pct": null,
           "program_points": 50000,
           "remaining_seats": 1,
           "seat_count_reliable": true,
           "segments": [
             {
-              "aircraft": "763",
-              "arrives_at": "2026-12-30T21:00:00Z",
-              "departs_at": "2026-12-30T12:50:00Z",
+              "aircraft": "7M9",
+              "arrives_at": "2026-12-31T22:47:00Z",
+              "departs_at": "2026-12-31T18:29:00Z",
+              "destination": "SAL",
+              "fare_class": "I",
+              "flight_number": "UA1425",
+              "origin": "EWR"
+            },
+            {
+              "aircraft": "320",
+              "arrives_at": "2027-01-02T03:40:00Z",
+              "departs_at": "2027-01-01T22:20:00Z",
               "destination": "LIM",
-              "fare_class": "U",
-              "flight_number": "LA2691",
+              "fare_class": "I",
+              "flight_number": "AV429",
+              "origin": "SAL"
+            }
+          ],
+          "stops": 1,
+          "tax_currency": "CAD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 12820,
+          "trip_id": "3KjISlNAV7q0MdwnZvvBOyCwhvG"
+        },
+        {
+          "approx_amex_mr": 58000,
+          "arrives_at": "2027-01-01T10:40:00Z",
+          "cabin": "business",
+          "carriers": "AC, AV",
+          "departs_at": "2026-12-31T15:30:00Z",
+          "effective_cost": 58000,
+          "flight_numbers": "AC8497, AC98, AV49",
+          "mixed_cabin_pct": null,
+          "program_points": 57678,
+          "remaining_seats": 1,
+          "seat_count_reliable": true,
+          "segments": [
+            {
+              "aircraft": "E75",
+              "arrives_at": "2026-12-31T17:07:00Z",
+              "departs_at": "2026-12-31T15:30:00Z",
+              "destination": "YUL",
+              "fare_class": "P",
+              "flight_number": "AC8497",
+              "origin": "EWR"
+            },
+            {
+              "aircraft": "788",
+              "arrives_at": "2027-01-01T05:20:00Z",
+              "departs_at": "2026-12-31T23:05:00Z",
+              "destination": "BOG",
+              "fare_class": "I",
+              "flight_number": "AC98",
+              "origin": "YUL"
+            },
+            {
+              "aircraft": "32N",
+              "arrives_at": "2027-01-01T10:40:00Z",
+              "departs_at": "2027-01-01T07:30:00Z",
+              "destination": "LIM",
+              "fare_class": "I",
+              "flight_number": "AV49",
+              "origin": "BOG"
+            }
+          ],
+          "stops": 2,
+          "tax_currency": "CAD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 10640,
+          "trip_id": "3IEa79cCxzho6EZ2yPob0334V10"
+        },
+        {
+          "approx_amex_mr": 58000,
+          "arrives_at": "2027-01-01T16:50:00Z",
+          "cabin": "business",
+          "carriers": "AC, AV",
+          "departs_at": "2026-12-31T15:30:00Z",
+          "effective_cost": 58000,
+          "flight_numbers": "AC8497, AC98, AV53",
+          "mixed_cabin_pct": null,
+          "program_points": 57678,
+          "remaining_seats": 1,
+          "seat_count_reliable": true,
+          "segments": [
+            {
+              "aircraft": "E75",
+              "arrives_at": "2026-12-31T17:07:00Z",
+              "departs_at": "2026-12-31T15:30:00Z",
+              "destination": "YUL",
+              "fare_class": "P",
+              "flight_number": "AC8497",
+              "origin": "EWR"
+            },
+            {
+              "aircraft": "788",
+              "arrives_at": "2027-01-01T05:20:00Z",
+              "departs_at": "2026-12-31T23:05:00Z",
+              "destination": "BOG",
+              "fare_class": "I",
+              "flight_number": "AC98",
+              "origin": "YUL"
+            },
+            {
+              "aircraft": "32N",
+              "arrives_at": "2027-01-01T16:50:00Z",
+              "departs_at": "2027-01-01T13:45:00Z",
+              "destination": "LIM",
+              "fare_class": "I",
+              "flight_number": "AV53",
+              "origin": "BOG"
+            }
+          ],
+          "stops": 2,
+          "tax_currency": "CAD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 10640,
+          "trip_id": "3N2lsoxBNFLfwnJou7AGcoascqG"
+        }
+      ],
+      "updated_at": "2026-12-06T18:47:23.070873Z"
+    },
+    {
+      "airlines": "LH, LX, SN",
+      "approx_amex_mr": 55000,
+      "availability_id": "3JQ86GeBKQUnbLmaiBYiNvHvfmA",
+      "business_available": true,
+      "date": "2026-12-31",
+      "destination": "ZRH",
+      "destination_region": "Europe",
+      "direct": true,
+      "effective_cost": 55000,
+      "funding": "AmEx Membership Rewards",
+      "origin": "JFK",
+      "program": "Avianca LifeMiles",
+      "program_points": 54010,
+      "remaining_seats": 9,
+      "seat_count_reliable": false,
+      "source": "lifemiles",
+      "trips": [
+        {
+          "approx_amex_mr": 55000,
+          "arrives_at": "2027-01-01T06:15:00Z",
+          "cabin": "business",
+          "carriers": "LX",
+          "departs_at": "2026-12-31T16:25:00Z",
+          "effective_cost": 55000,
+          "flight_numbers": "LX17",
+          "mixed_cabin_pct": null,
+          "program_points": 54010,
+          "remaining_seats": 9,
+          "seat_count_reliable": false,
+          "segments": [
+            {
+              "aircraft": "333",
+              "arrives_at": "2027-01-01T06:15:00Z",
+              "departs_at": "2026-12-31T16:25:00Z",
+              "destination": "ZRH",
+              "fare_class": "I",
+              "flight_number": "LX17",
               "origin": "JFK"
             }
           ],
           "stops": null,
           "tax_currency": "USD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 5555,
-          "trip_id": "3NFFaRG0ToIQi9gNrtzonVXfUFT"
+          "taxes_minor_units": 2900,
+          "trip_id": "3NGcR3HQ8EftWyABoqt6zbtKjE9"
+        },
+        {
+          "approx_amex_mr": 55000,
+          "arrives_at": "2027-01-01T10:50:00Z",
+          "cabin": "business",
+          "carriers": "LX",
+          "departs_at": "2026-12-31T21:00:00Z",
+          "effective_cost": 55000,
+          "flight_numbers": "LX15",
+          "mixed_cabin_pct": null,
+          "program_points": 54010,
+          "remaining_seats": 5,
+          "seat_count_reliable": false,
+          "segments": [
+            {
+              "aircraft": "333",
+              "arrives_at": "2027-01-01T10:50:00Z",
+              "departs_at": "2026-12-31T21:00:00Z",
+              "destination": "ZRH",
+              "fare_class": "I",
+              "flight_number": "LX15",
+              "origin": "JFK"
+            }
+          ],
+          "stops": null,
+          "tax_currency": "USD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 2900,
+          "trip_id": "3NGcR21vXzuZi8748QnOssfFqfJ"
+        },
+        {
+          "approx_amex_mr": 55000,
+          "arrives_at": "2027-01-01T14:35:00Z",
+          "cabin": "business",
+          "carriers": "LX",
+          "departs_at": "2026-12-31T19:35:00Z",
+          "effective_cost": 55000,
+          "flight_numbers": "LX23, LX2813",
+          "mixed_cabin_pct": null,
+          "program_points": 54010,
+          "remaining_seats": 8,
+          "seat_count_reliable": false,
+          "segments": [
+            {
+              "aircraft": "333",
+              "arrives_at": "2027-01-01T09:20:00Z",
+              "departs_at": "2026-12-31T19:35:00Z",
+              "destination": "GVA",
+              "fare_class": "I",
+              "flight_number": "LX23",
+              "origin": "JFK"
+            },
+            {
+              "aircraft": "223",
+              "arrives_at": "2027-01-01T14:35:00Z",
+              "departs_at": "2027-01-01T13:40:00Z",
+              "destination": "ZRH",
+              "fare_class": "I",
+              "flight_number": "LX2813",
+              "origin": "GVA"
+            }
+          ],
+          "stops": 1,
+          "tax_currency": "USD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 6160,
+          "trip_id": "3NGcQzeES0FIPnXB6sByssSYp6H"
         }
       ],
-      "updated_at": "2026-12-10T01:16:34.269606Z"
+      "updated_at": "2026-12-11T03:23:04.840486Z"
     },
     {
-      "airlines": "EN, LH, LX, UA, VL",
-      "approx_amex_mr": 60000,
-      "availability_id": "37zzbYzFl1h1J2sZGaPBfXDj1kd",
+      "airlines": "AC",
+      "approx_amex_mr": 59000,
+      "availability_id": "37qdO5El2YMAJA5j2M9qVq9yci9",
       "business_available": true,
-      "date": "2026-12-29",
+      "date": "2026-12-25",
+      "destination": "YYC",
+      "destination_region": "targeted-non-Europe-hiking",
+      "direct": false,
+      "effective_cost": 59000,
+      "funding": "AmEx Membership Rewards",
+      "origin": "EWR",
+      "program": "Air Canada Aeroplan",
+      "program_points": 58601,
+      "remaining_seats": 2,
+      "seat_count_reliable": true,
+      "source": "aeroplan",
+      "trips": [
+        {
+          "approx_amex_mr": 59000,
+          "arrives_at": "2026-12-26T00:50:00Z",
+          "cabin": "business",
+          "carriers": "AC",
+          "departs_at": "2026-12-25T10:20:00Z",
+          "effective_cost": 59000,
+          "flight_numbers": "AC8493, AC327",
+          "mixed_cabin_pct": null,
+          "program_points": 58601,
+          "remaining_seats": 2,
+          "seat_count_reliable": true,
+          "segments": [
+            {
+              "aircraft": "E75",
+              "arrives_at": "2026-12-25T11:57:00Z",
+              "departs_at": "2026-12-25T10:20:00Z",
+              "destination": "YUL",
+              "fare_class": "Z",
+              "flight_number": "AC8493",
+              "origin": "EWR"
+            },
+            {
+              "aircraft": "223",
+              "arrives_at": "2026-12-26T00:50:00Z",
+              "departs_at": "2026-12-25T20:55:00Z",
+              "destination": "YYC",
+              "fare_class": "I",
+              "flight_number": "AC327",
+              "origin": "YUL"
+            }
+          ],
+          "stops": 1,
+          "tax_currency": "CAD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 9733,
+          "trip_id": "3I1RPO1x03qzKuCG5qaEQ5lowv5"
+        }
+      ],
+      "updated_at": "2026-12-10T21:38:19.969351Z"
+    },
+    {
+      "airlines": "LH, UA",
+      "approx_amex_mr": 60000,
+      "availability_id": "37x7YZ5Vi4vznMLY7ljDm75FRB8",
+      "business_available": true,
+      "date": "2026-12-28",
       "destination": "FRA",
       "destination_region": "Europe",
       "direct": true,
@@ -206,10 +611,10 @@
       "trips": [
         {
           "approx_amex_mr": 60000,
-          "arrives_at": "2026-12-30T07:20:00Z",
+          "arrives_at": "2026-12-29T07:20:00Z",
           "cabin": "business",
           "carriers": "LH",
-          "departs_at": "2026-12-29T18:00:00Z",
+          "departs_at": "2026-12-28T18:00:00Z",
           "effective_cost": 60000,
           "flight_numbers": "LH403",
           "mixed_cabin_pct": null,
@@ -219,8 +624,8 @@
           "segments": [
             {
               "aircraft": "74H",
-              "arrives_at": "2026-12-30T07:20:00Z",
-              "departs_at": "2026-12-29T18:00:00Z",
+              "arrives_at": "2026-12-29T07:20:00Z",
+              "departs_at": "2026-12-28T18:00:00Z",
               "destination": "FRA",
               "fare_class": "I",
               "flight_number": "LH403",
@@ -230,144 +635,56 @@
           "stops": null,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 8030,
-          "trip_id": "3NCnRg56uHrl68G9QMp2fgMDFBO"
+          "taxes_minor_units": 8040,
+          "trip_id": "3N9ECwl8GLyiWgviXJathDx4Pd0"
         },
         {
           "approx_amex_mr": 60000,
-          "arrives_at": "2026-12-30T15:50:00Z",
+          "arrives_at": "2026-12-30T05:20:00Z",
           "cabin": "business",
           "carriers": "LH, UA",
-          "departs_at": "2026-12-29T17:35:00Z",
+          "departs_at": "2026-12-28T21:30:00Z",
           "effective_cost": 60000,
-          "flight_numbers": "UA70, LH997",
+          "flight_numbers": "UA2691, LH423",
           "mixed_cabin_pct": null,
           "program_points": 60000,
-          "remaining_seats": 3,
+          "remaining_seats": 1,
           "seat_count_reliable": true,
           "segments": [
             {
-              "aircraft": "763",
-              "arrives_at": "2026-12-30T07:15:00Z",
-              "departs_at": "2026-12-29T17:35:00Z",
-              "destination": "AMS",
+              "aircraft": "739",
+              "arrives_at": "2026-12-28T22:50:00Z",
+              "departs_at": "2026-12-28T21:30:00Z",
+              "destination": "BOS",
               "fare_class": "I",
-              "flight_number": "UA70",
+              "flight_number": "UA2691",
               "origin": "EWR"
             },
-            {
-              "aircraft": "32N",
-              "arrives_at": "2026-12-30T15:50:00Z",
-              "departs_at": "2026-12-30T14:45:00Z",
-              "destination": "FRA",
-              "fare_class": "I",
-              "flight_number": "LH997",
-              "origin": "AMS"
-            }
-          ],
-          "stops": 1,
-          "tax_currency": "CAD",
-          "tax_currency_symbol": "$",
-          "taxes_minor_units": 12060,
-          "trip_id": "3Ma2swy3uhiDSQu8CzJylXJO26w"
-        },
-        {
-          "approx_amex_mr": 60000,
-          "arrives_at": "2026-12-30T09:50:00Z",
-          "cabin": "business",
-          "carriers": "UA, VL",
-          "departs_at": "2026-12-29T17:35:00Z",
-          "effective_cost": 60000,
-          "flight_numbers": "UA70, VL993",
-          "mixed_cabin_pct": null,
-          "program_points": 60000,
-          "remaining_seats": 3,
-          "seat_count_reliable": true,
-          "segments": [
-            {
-              "aircraft": "763",
-              "arrives_at": "2026-12-30T07:15:00Z",
-              "departs_at": "2026-12-29T17:35:00Z",
-              "destination": "AMS",
-              "fare_class": "I",
-              "flight_number": "UA70",
-              "origin": "EWR"
-            },
-            {
-              "aircraft": "32N",
-              "arrives_at": "2026-12-30T09:50:00Z",
-              "departs_at": "2026-12-30T08:45:00Z",
-              "destination": "FRA",
-              "fare_class": "I",
-              "flight_number": "VL993",
-              "origin": "AMS"
-            }
-          ],
-          "stops": 1,
-          "tax_currency": "CAD",
-          "tax_currency_symbol": "$",
-          "taxes_minor_units": 12060,
-          "trip_id": "3MOaLnflQLYFjISeoCUAPfD4JR7"
-        }
-      ],
-      "updated_at": "2026-12-09T22:34:01.839506Z"
-    },
-    {
-      "airlines": "LX",
-      "approx_amex_mr": 60000,
-      "availability_id": "382AIyA2tE1DWGmN0Oknpr8iw9D",
-      "business_available": true,
-      "date": "2026-12-30",
-      "destination": "ZRH",
-      "destination_region": "Europe",
-      "direct": true,
-      "effective_cost": 60000,
-      "funding": "AmEx Membership Rewards",
-      "origin": "EWR",
-      "program": "Air Canada Aeroplan",
-      "program_points": 60000,
-      "remaining_seats": 9,
-      "seat_count_reliable": true,
-      "source": "aeroplan",
-      "trips": [
-        {
-          "approx_amex_mr": 60000,
-          "arrives_at": "2026-12-31T11:35:00Z",
-          "cabin": "business",
-          "carriers": "LX",
-          "departs_at": "2026-12-30T22:00:00Z",
-          "effective_cost": 60000,
-          "flight_numbers": "LX19",
-          "mixed_cabin_pct": null,
-          "program_points": 60000,
-          "remaining_seats": 9,
-          "seat_count_reliable": true,
-          "segments": [
             {
               "aircraft": "333",
-              "arrives_at": "2026-12-31T11:35:00Z",
-              "departs_at": "2026-12-30T22:00:00Z",
-              "destination": "ZRH",
+              "arrives_at": "2026-12-30T05:20:00Z",
+              "departs_at": "2026-12-29T16:05:00Z",
+              "destination": "FRA",
               "fare_class": "I",
-              "flight_number": "LX19",
-              "origin": "EWR"
+              "flight_number": "LH423",
+              "origin": "BOS"
             }
           ],
-          "stops": null,
+          "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 8030,
-          "trip_id": "3ND8m8lYn95nUxxtSsh2zFHSyAa"
+          "taxes_minor_units": 8840,
+          "trip_id": "3Mmqikv2CDd3cKVyH3NjLlsinS9"
         }
       ],
-      "updated_at": "2026-12-09T23:18:43.893127Z"
+      "updated_at": "2026-12-11T02:59:03.208873Z"
     },
     {
-      "airlines": "EN, LH, LX, SN",
+      "airlines": "LH, LX",
       "approx_amex_mr": 60000,
-      "availability_id": "3888oIbQ8TzVQHbwnENGHqEkJDm",
+      "availability_id": "382qaXTLaRsmlrGdD6apCdmGQFE",
       "business_available": true,
-      "date": "2026-12-31",
+      "date": "2026-12-30",
       "destination": "GVA",
       "destination_region": "Europe",
       "direct": true,
@@ -382,21 +699,21 @@
       "trips": [
         {
           "approx_amex_mr": 60000,
-          "arrives_at": "2027-01-01T09:20:00Z",
+          "arrives_at": "2026-12-31T09:20:00Z",
           "cabin": "business",
           "carriers": "LX",
-          "departs_at": "2026-12-31T19:35:00Z",
+          "departs_at": "2026-12-30T19:35:00Z",
           "effective_cost": 60000,
           "flight_numbers": "LX23",
           "mixed_cabin_pct": null,
           "program_points": 60000,
-          "remaining_seats": 4,
+          "remaining_seats": 9,
           "seat_count_reliable": true,
           "segments": [
             {
               "aircraft": "333",
-              "arrives_at": "2027-01-01T09:20:00Z",
-              "departs_at": "2026-12-31T19:35:00Z",
+              "arrives_at": "2026-12-31T09:20:00Z",
+              "departs_at": "2026-12-30T19:35:00Z",
               "destination": "GVA",
               "fare_class": "I",
               "flight_number": "LX23",
@@ -406,95 +723,95 @@
           "stops": null,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 8030,
-          "trip_id": "3MztET0IpkmFzl1riA2oUgVE8sJ"
+          "taxes_minor_units": 8040,
+          "trip_id": "3NJQOvQmaoVXPwYLj3GoIv5Mw2B"
         },
         {
-          "approx_amex_mr": 60000,
-          "arrives_at": "2027-01-01T22:30:00Z",
+          "approx_amex_mr": 75000,
+          "arrives_at": "2026-12-31T15:45:00Z",
           "cabin": "business",
-          "carriers": "LX, SN",
-          "departs_at": "2026-12-31T18:25:00Z",
-          "effective_cost": 60000,
-          "flight_numbers": "SN502, LX799",
+          "carriers": "LX",
+          "departs_at": "2026-12-30T21:00:00Z",
+          "effective_cost": 75000,
+          "flight_numbers": "LX15, LX2814",
           "mixed_cabin_pct": null,
-          "program_points": 60000,
-          "remaining_seats": 8,
-          "seat_count_reliable": true,
-          "segments": [
-            {
-              "aircraft": "333",
-              "arrives_at": "2027-01-01T07:40:00Z",
-              "departs_at": "2026-12-31T18:25:00Z",
-              "destination": "BRU",
-              "fare_class": "I",
-              "flight_number": "SN502",
-              "origin": "JFK"
-            },
-            {
-              "aircraft": "223",
-              "arrives_at": "2027-01-01T22:30:00Z",
-              "departs_at": "2027-01-01T21:15:00Z",
-              "destination": "GVA",
-              "fare_class": "I",
-              "flight_number": "LX799",
-              "origin": "BRU"
-            }
-          ],
-          "stops": 1,
-          "tax_currency": "CAD",
-          "tax_currency_symbol": "$",
-          "taxes_minor_units": 11640,
-          "trip_id": "3MbQKFjwmFeRxMbnB8fW2oPQfdu"
-        },
-        {
-          "approx_amex_mr": 60000,
-          "arrives_at": "2027-01-01T16:15:00Z",
-          "cabin": "business",
-          "carriers": "SN",
-          "departs_at": "2026-12-31T18:25:00Z",
-          "effective_cost": 60000,
-          "flight_numbers": "SN502, SN2721",
-          "mixed_cabin_pct": null,
-          "program_points": 60000,
+          "program_points": 75000,
           "remaining_seats": 4,
           "seat_count_reliable": true,
           "segments": [
             {
               "aircraft": "333",
-              "arrives_at": "2027-01-01T07:40:00Z",
-              "departs_at": "2026-12-31T18:25:00Z",
-              "destination": "BRU",
+              "arrives_at": "2026-12-31T10:50:00Z",
+              "departs_at": "2026-12-30T21:00:00Z",
+              "destination": "ZRH",
               "fare_class": "I",
-              "flight_number": "SN502",
+              "flight_number": "LX15",
               "origin": "JFK"
             },
             {
-              "aircraft": "320",
-              "arrives_at": "2027-01-01T16:15:00Z",
-              "departs_at": "2027-01-01T15:00:00Z",
+              "aircraft": "223",
+              "arrives_at": "2026-12-31T15:45:00Z",
+              "departs_at": "2026-12-31T14:55:00Z",
               "destination": "GVA",
               "fare_class": "I",
-              "flight_number": "SN2721",
-              "origin": "BRU"
+              "flight_number": "LX2814",
+              "origin": "ZRH"
             }
           ],
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 11640,
-          "trip_id": "3MhHEsArubIT6cyYM6oj3xrauzM"
+          "taxes_minor_units": 10380,
+          "trip_id": "3NJQOxjA53umg2VEJ7C3CepiaaI"
+        },
+        {
+          "approx_amex_mr": 75000,
+          "arrives_at": "2026-12-31T08:35:00Z",
+          "cabin": "business",
+          "carriers": "LH",
+          "departs_at": "2026-12-30T15:55:00Z",
+          "effective_cost": 75000,
+          "flight_numbers": "LH401, LH1212",
+          "mixed_cabin_pct": null,
+          "program_points": 75000,
+          "remaining_seats": 1,
+          "seat_count_reliable": true,
+          "segments": [
+            {
+              "aircraft": "359",
+              "arrives_at": "2026-12-31T05:15:00Z",
+              "departs_at": "2026-12-30T15:55:00Z",
+              "destination": "FRA",
+              "fare_class": "I",
+              "flight_number": "LH401",
+              "origin": "JFK"
+            },
+            {
+              "aircraft": "320",
+              "arrives_at": "2026-12-31T08:35:00Z",
+              "departs_at": "2026-12-31T07:25:00Z",
+              "destination": "GVA",
+              "fare_class": "I",
+              "flight_number": "LH1212",
+              "origin": "FRA"
+            }
+          ],
+          "stops": 1,
+          "tax_currency": "CAD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 14100,
+          "trip_id": "3NJQOx3IZREd4aMTRtBM2RGprGL"
         }
       ],
-      "updated_at": "2026-12-09T22:01:20.965643Z"
+      "updated_at": "2026-12-11T04:17:41.728013Z"
     },
     {
-      "airlines": "TK",
+      "airlines": "LH, SN",
       "approx_amex_mr": 60000,
-      "availability_id": "3JQBl4QJGdrnJfawpuFJJ2Ip3MW",
+      "availability_id": "3JQ16gzUQk0o2uRdm7OoGwoAO7I",
       "business_available": true,
-      "date": "2026-12-29",
-      "destination": "IST",
+      "date": "2026-12-31",
+      "destination": "BRU",
       "destination_region": "Europe",
       "direct": true,
       "effective_cost": 60000,
@@ -502,30 +819,156 @@
       "origin": "JFK",
       "program": "Avianca LifeMiles",
       "program_points": 59500,
-      "remaining_seats": 1,
+      "remaining_seats": 9,
       "seat_count_reliable": false,
       "source": "lifemiles",
       "trips": [
         {
           "approx_amex_mr": 60000,
-          "arrives_at": "2026-12-29T18:10:00Z",
+          "arrives_at": "2027-01-01T07:40:00Z",
           "cabin": "business",
-          "carriers": "TK",
-          "departs_at": "2026-12-29T00:20:00Z",
+          "carriers": "SN",
+          "departs_at": "2026-12-31T18:25:00Z",
           "effective_cost": 60000,
-          "flight_numbers": "TK12",
+          "flight_numbers": "SN502",
           "mixed_cabin_pct": null,
           "program_points": 59500,
-          "remaining_seats": 1,
+          "remaining_seats": 9,
           "seat_count_reliable": false,
           "segments": [
             {
-              "aircraft": "789",
-              "arrives_at": "2026-12-29T18:10:00Z",
-              "departs_at": "2026-12-29T00:20:00Z",
-              "destination": "IST",
+              "aircraft": "333",
+              "arrives_at": "2027-01-01T07:40:00Z",
+              "departs_at": "2026-12-31T18:25:00Z",
+              "destination": "BRU",
               "fare_class": "I",
-              "flight_number": "TK12",
+              "flight_number": "SN502",
+              "origin": "JFK"
+            }
+          ],
+          "stops": null,
+          "tax_currency": "USD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 2930,
+          "trip_id": "3NGQ7k5vybPHxWRVme9XsNxNVqg"
+        },
+        {
+          "approx_amex_mr": 60000,
+          "arrives_at": "2027-01-01T16:15:00Z",
+          "cabin": "business",
+          "carriers": "LH, SN",
+          "departs_at": "2026-12-31T17:30:00Z",
+          "effective_cost": 60000,
+          "flight_numbers": "LH411, SN2646",
+          "mixed_cabin_pct": null,
+          "program_points": 59500,
+          "remaining_seats": 4,
+          "seat_count_reliable": false,
+          "segments": [
+            {
+              "aircraft": "359",
+              "arrives_at": "2027-01-01T07:05:00Z",
+              "departs_at": "2026-12-31T17:30:00Z",
+              "destination": "MUC",
+              "fare_class": "I",
+              "flight_number": "LH411",
+              "origin": "JFK"
+            },
+            {
+              "aircraft": "319",
+              "arrives_at": "2027-01-01T16:15:00Z",
+              "departs_at": "2027-01-01T14:55:00Z",
+              "destination": "BRU",
+              "fare_class": "I",
+              "flight_number": "SN2646",
+              "origin": "MUC"
+            }
+          ],
+          "stops": 1,
+          "tax_currency": "USD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 5320,
+          "trip_id": "3NGQ7jnSte6scTOC29BuJ5WZDkG"
+        },
+        {
+          "approx_amex_mr": 60000,
+          "arrives_at": "2027-01-01T13:10:00Z",
+          "cabin": "business",
+          "carriers": "LH, SN",
+          "departs_at": "2026-12-31T17:30:00Z",
+          "effective_cost": 60000,
+          "flight_numbers": "LH411, SN2644",
+          "mixed_cabin_pct": null,
+          "program_points": 59500,
+          "remaining_seats": 2,
+          "seat_count_reliable": false,
+          "segments": [
+            {
+              "aircraft": "359",
+              "arrives_at": "2027-01-01T07:05:00Z",
+              "departs_at": "2026-12-31T17:30:00Z",
+              "destination": "MUC",
+              "fare_class": "I",
+              "flight_number": "LH411",
+              "origin": "JFK"
+            },
+            {
+              "aircraft": "320",
+              "arrives_at": "2027-01-01T13:10:00Z",
+              "departs_at": "2027-01-01T11:50:00Z",
+              "destination": "BRU",
+              "fare_class": "I",
+              "flight_number": "SN2644",
+              "origin": "MUC"
+            }
+          ],
+          "stops": 1,
+          "tax_currency": "USD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 5320,
+          "trip_id": "3NGQ7gdkR4UgltYLP9iHmbsRXnA"
+        }
+      ],
+      "updated_at": "2026-12-10T14:33:22.305288Z"
+    },
+    {
+      "airlines": "LH, SN",
+      "approx_amex_mr": 60000,
+      "availability_id": "3JQ3FuTLFtGFUaLBnx12JaC270z",
+      "business_available": true,
+      "date": "2026-12-31",
+      "destination": "MUC",
+      "destination_region": "Europe",
+      "direct": true,
+      "effective_cost": 60000,
+      "funding": "AmEx Membership Rewards",
+      "origin": "JFK",
+      "program": "Avianca LifeMiles",
+      "program_points": 59500,
+      "remaining_seats": 8,
+      "seat_count_reliable": false,
+      "source": "lifemiles",
+      "trips": [
+        {
+          "approx_amex_mr": 60000,
+          "arrives_at": "2027-01-01T07:05:00Z",
+          "cabin": "business",
+          "carriers": "LH",
+          "departs_at": "2026-12-31T17:30:00Z",
+          "effective_cost": 60000,
+          "flight_numbers": "LH411",
+          "mixed_cabin_pct": null,
+          "program_points": 59500,
+          "remaining_seats": 7,
+          "seat_count_reliable": false,
+          "segments": [
+            {
+              "aircraft": "359",
+              "arrives_at": "2027-01-01T07:05:00Z",
+              "departs_at": "2026-12-31T17:30:00Z",
+              "destination": "MUC",
+              "fare_class": "I",
+              "flight_number": "LH411",
               "origin": "JFK"
             }
           ],
@@ -533,10 +976,86 @@
           "tax_currency": "USD",
           "tax_currency_symbol": "$",
           "taxes_minor_units": 2900,
-          "trip_id": "3N9cXoDW4n0wc3wHbnbiPpfbF6U"
+          "trip_id": "3NGcRe2RWajWmdWp7jHyQPjA5TF"
+        },
+        {
+          "approx_amex_mr": 60000,
+          "arrives_at": "2027-01-01T08:10:00Z",
+          "cabin": "business",
+          "carriers": "LH",
+          "departs_at": "2026-12-31T15:55:00Z",
+          "effective_cost": 60000,
+          "flight_numbers": "LH401, LH94",
+          "mixed_cabin_pct": null,
+          "program_points": 59500,
+          "remaining_seats": 8,
+          "seat_count_reliable": false,
+          "segments": [
+            {
+              "aircraft": "359",
+              "arrives_at": "2027-01-01T05:15:00Z",
+              "departs_at": "2026-12-31T15:55:00Z",
+              "destination": "FRA",
+              "fare_class": "I",
+              "flight_number": "LH401",
+              "origin": "JFK"
+            },
+            {
+              "aircraft": "321",
+              "arrives_at": "2027-01-01T08:10:00Z",
+              "departs_at": "2027-01-01T07:15:00Z",
+              "destination": "MUC",
+              "fare_class": "I",
+              "flight_number": "LH94",
+              "origin": "FRA"
+            }
+          ],
+          "stops": 1,
+          "tax_currency": "USD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 7300,
+          "trip_id": "3NGcRdwYLNuLbv6xmZkAgnDIIQ5"
+        },
+        {
+          "approx_amex_mr": 60000,
+          "arrives_at": "2027-01-01T09:10:00Z",
+          "cabin": "business",
+          "carriers": "LH",
+          "departs_at": "2026-12-31T15:55:00Z",
+          "effective_cost": 60000,
+          "flight_numbers": "LH401, LH96",
+          "mixed_cabin_pct": null,
+          "program_points": 59500,
+          "remaining_seats": 8,
+          "seat_count_reliable": false,
+          "segments": [
+            {
+              "aircraft": "359",
+              "arrives_at": "2027-01-01T05:15:00Z",
+              "departs_at": "2026-12-31T15:55:00Z",
+              "destination": "FRA",
+              "fare_class": "I",
+              "flight_number": "LH401",
+              "origin": "JFK"
+            },
+            {
+              "aircraft": "321",
+              "arrives_at": "2027-01-01T09:10:00Z",
+              "departs_at": "2027-01-01T08:15:00Z",
+              "destination": "MUC",
+              "fare_class": "I",
+              "flight_number": "LH96",
+              "origin": "FRA"
+            }
+          ],
+          "stops": 1,
+          "tax_currency": "USD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 7300,
+          "trip_id": "3NGcRfNYuWr2d2hw5UjsZAlmFnr"
         }
       ],
-      "updated_at": "2026-12-09T22:42:44.065196Z"
+      "updated_at": "2026-12-11T03:26:43.030091Z"
     },
     {
       "airlines": "LH, LX, SN",
@@ -556,6 +1075,44 @@
       "seat_count_reliable": false,
       "source": "lifemiles",
       "trips": [
+        {
+          "approx_amex_mr": 60000,
+          "arrives_at": "2027-01-01T09:00:00Z",
+          "cabin": "business",
+          "carriers": "LX",
+          "departs_at": "2026-12-31T16:25:00Z",
+          "effective_cost": 60000,
+          "flight_numbers": "LX17, LX1266",
+          "mixed_cabin_pct": null,
+          "program_points": 59500,
+          "remaining_seats": 9,
+          "seat_count_reliable": false,
+          "segments": [
+            {
+              "aircraft": "333",
+              "arrives_at": "2027-01-01T06:15:00Z",
+              "departs_at": "2026-12-31T16:25:00Z",
+              "destination": "ZRH",
+              "fare_class": "I",
+              "flight_number": "LX17",
+              "origin": "JFK"
+            },
+            {
+              "aircraft": "223",
+              "arrives_at": "2027-01-01T09:00:00Z",
+              "departs_at": "2027-01-01T07:10:00Z",
+              "destination": "CPH",
+              "fare_class": "I",
+              "flight_number": "LX1266",
+              "origin": "ZRH"
+            }
+          ],
+          "stops": 1,
+          "tax_currency": "USD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 4970,
+          "trip_id": "3NG7lOjL7dIXfvYAXNYpJttr04X"
+        },
         {
           "approx_amex_mr": 60000,
           "arrives_at": "2027-01-01T11:25:00Z",
@@ -604,7 +1161,7 @@
           "flight_numbers": "LH401, LH822",
           "mixed_cabin_pct": null,
           "program_points": 59500,
-          "remaining_seats": 6,
+          "remaining_seats": 8,
           "seat_count_reliable": false,
           "segments": [
             {
@@ -631,147 +1188,12 @@
           "tax_currency_symbol": "$",
           "taxes_minor_units": 7510,
           "trip_id": "3NG7lMygnEIQzG8G90Mt9jMosQd"
-        },
-        {
-          "approx_amex_mr": 60000,
-          "arrives_at": "2027-01-01T12:25:00Z",
-          "cabin": "business",
-          "carriers": "LH",
-          "departs_at": "2026-12-31T17:30:00Z",
-          "effective_cost": 60000,
-          "flight_numbers": "LH411, LH2440",
-          "mixed_cabin_pct": null,
-          "program_points": 59500,
-          "remaining_seats": 5,
-          "seat_count_reliable": false,
-          "segments": [
-            {
-              "aircraft": "359",
-              "arrives_at": "2027-01-01T07:05:00Z",
-              "departs_at": "2026-12-31T17:30:00Z",
-              "destination": "MUC",
-              "fare_class": "I",
-              "flight_number": "LH411",
-              "origin": "JFK"
-            },
-            {
-              "aircraft": "32N",
-              "arrives_at": "2027-01-01T12:25:00Z",
-              "departs_at": "2027-01-01T10:50:00Z",
-              "destination": "CPH",
-              "fare_class": "I",
-              "flight_number": "LH2440",
-              "origin": "MUC"
-            }
-          ],
-          "stops": 1,
-          "tax_currency": "USD",
-          "tax_currency_symbol": "$",
-          "taxes_minor_units": 4700,
-          "trip_id": "3NG7lUHDZ0ZidXeJtWzOtWMg3Ih"
         }
       ],
-      "updated_at": "2026-12-10T00:15:00.041092Z"
+      "updated_at": "2026-12-11T00:30:59.857189Z"
     },
     {
-      "airlines": "AC",
-      "approx_amex_mr": 60000,
-      "availability_id": "37qdO5El2YMAJA5j2M9qVq9yci9",
-      "business_available": true,
-      "date": "2026-12-25",
-      "destination": "YYC",
-      "destination_region": "targeted-non-Europe-hiking",
-      "direct": false,
-      "effective_cost": 60000,
-      "funding": "AmEx Membership Rewards",
-      "origin": "EWR",
-      "program": "Air Canada Aeroplan",
-      "program_points": 59541,
-      "remaining_seats": 6,
-      "seat_count_reliable": true,
-      "source": "aeroplan",
-      "trips": [
-        {
-          "approx_amex_mr": 60000,
-          "arrives_at": "2026-12-26T00:50:00Z",
-          "cabin": "business",
-          "carriers": "AC",
-          "departs_at": "2026-12-25T10:20:00Z",
-          "effective_cost": 60000,
-          "flight_numbers": "AC8493, AC327",
-          "mixed_cabin_pct": null,
-          "program_points": 59541,
-          "remaining_seats": 2,
-          "seat_count_reliable": true,
-          "segments": [
-            {
-              "aircraft": "E75",
-              "arrives_at": "2026-12-25T11:57:00Z",
-              "departs_at": "2026-12-25T10:20:00Z",
-              "destination": "YUL",
-              "fare_class": "Z",
-              "flight_number": "AC8493",
-              "origin": "EWR"
-            },
-            {
-              "aircraft": "223",
-              "arrives_at": "2026-12-26T00:50:00Z",
-              "departs_at": "2026-12-25T20:55:00Z",
-              "destination": "YYC",
-              "fare_class": "I",
-              "flight_number": "AC327",
-              "origin": "YUL"
-            }
-          ],
-          "stops": 1,
-          "tax_currency": "CAD",
-          "tax_currency_symbol": "$",
-          "taxes_minor_units": 9723,
-          "trip_id": "3I1RPO1x03qzKuCG5qaEQ5lowv5"
-        },
-        {
-          "approx_amex_mr": 67000,
-          "arrives_at": "2026-12-26T00:50:00Z",
-          "cabin": "business",
-          "carriers": "AC",
-          "departs_at": "2026-12-25T15:30:00Z",
-          "effective_cost": 67000,
-          "flight_numbers": "AC8497, AC327",
-          "mixed_cabin_pct": null,
-          "program_points": 66043,
-          "remaining_seats": 1,
-          "seat_count_reliable": true,
-          "segments": [
-            {
-              "aircraft": "E75",
-              "arrives_at": "2026-12-25T17:07:00Z",
-              "departs_at": "2026-12-25T15:30:00Z",
-              "destination": "YUL",
-              "fare_class": "I",
-              "flight_number": "AC8497",
-              "origin": "EWR"
-            },
-            {
-              "aircraft": "223",
-              "arrives_at": "2026-12-26T00:50:00Z",
-              "departs_at": "2026-12-25T20:55:00Z",
-              "destination": "YYC",
-              "fare_class": "I",
-              "flight_number": "AC327",
-              "origin": "YUL"
-            }
-          ],
-          "stops": 1,
-          "tax_currency": "CAD",
-          "tax_currency_symbol": "$",
-          "taxes_minor_units": 4590,
-          "trip_id": "3I1RPTwELFw4k2jeU5RqI8yr1jn"
-        }
-      ],
-      "updated_at": "2026-12-08T22:20:44.264344Z"
-    },
-    {
-      "airlines": "LH",
+      "airlines": "LH, LO, LX",
       "approx_amex_mr": 60000,
       "availability_id": "3JQMs1TmruhnE9XOi8lRxxDZHVG",
       "business_available": true,
@@ -784,21 +1206,21 @@
       "origin": "JFK",
       "program": "Avianca LifeMiles",
       "program_points": 59500,
-      "remaining_seats": 6,
+      "remaining_seats": 8,
       "seat_count_reliable": false,
       "source": "lifemiles",
       "trips": [
         {
           "approx_amex_mr": 60000,
-          "arrives_at": "2027-01-01T12:50:00Z",
+          "arrives_at": "2027-01-01T12:25:00Z",
           "cabin": "business",
-          "carriers": "LH",
+          "carriers": "LH, LO",
           "departs_at": "2026-12-31T15:55:00Z",
           "effective_cost": 60000,
-          "flight_numbers": "LH401, LH96, LH1612",
+          "flight_numbers": "LH401, LO382",
           "mixed_cabin_pct": null,
           "program_points": 59500,
-          "remaining_seats": 6,
+          "remaining_seats": 8,
           "seat_count_reliable": false,
           "segments": [
             {
@@ -811,29 +1233,20 @@
               "origin": "JFK"
             },
             {
-              "aircraft": "321",
-              "arrives_at": "2027-01-01T09:10:00Z",
-              "departs_at": "2027-01-01T08:15:00Z",
-              "destination": "MUC",
-              "fare_class": "I",
-              "flight_number": "LH96",
-              "origin": "FRA"
-            },
-            {
-              "aircraft": "319",
-              "arrives_at": "2027-01-01T12:50:00Z",
-              "departs_at": "2027-01-01T11:20:00Z",
+              "aircraft": "E75",
+              "arrives_at": "2027-01-01T12:25:00Z",
+              "departs_at": "2027-01-01T10:35:00Z",
               "destination": "WAW",
               "fare_class": "I",
-              "flight_number": "LH1612",
-              "origin": "MUC"
+              "flight_number": "LO382",
+              "origin": "FRA"
             }
           ],
-          "stops": 2,
+          "stops": 1,
           "tax_currency": "USD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 10000,
-          "trip_id": "3NFxHBCRApaflmzLUwIevyltHwI"
+          "taxes_minor_units": 7310,
+          "trip_id": "3NHa64a5ZJ1DU02jyLtWHKPySGw"
         },
         {
           "approx_amex_mr": 60000,
@@ -845,7 +1258,7 @@
           "flight_numbers": "LH411, LH1612",
           "mixed_cabin_pct": null,
           "program_points": 59500,
-          "remaining_seats": 5,
+          "remaining_seats": 7,
           "seat_count_reliable": false,
           "segments": [
             {
@@ -872,151 +1285,54 @@
           "tax_currency_symbol": "$",
           "taxes_minor_units": 4700,
           "trip_id": "3NFxHDur1d1tVmdETzSS9fj2F2G"
-        }
-      ],
-      "updated_at": "2026-12-09T22:48:46.954258Z"
-    },
-    {
-      "airlines": "AF, KL",
-      "approx_amex_mr": 60000,
-      "availability_id": "37tbpB6wixrbuyyu8qIquQLx0jr",
-      "business_available": true,
-      "date": "2026-12-30",
-      "destination": "BER",
-      "destination_region": "Europe",
-      "direct": false,
-      "effective_cost": 60000,
-      "funding": "AmEx Membership Rewards",
-      "origin": "JFK",
-      "program": "Air France/KLM Flying Blue",
-      "program_points": 60000,
-      "remaining_seats": 5,
-      "seat_count_reliable": true,
-      "source": "flyingblue",
-      "trips": [
+        },
         {
           "approx_amex_mr": 60000,
-          "arrives_at": "2026-12-31T09:25:00Z",
+          "arrives_at": "2027-01-01T13:45:00Z",
           "cabin": "business",
-          "carriers": "KL, KL",
-          "departs_at": "2026-12-30T17:00:00Z",
+          "carriers": "LX",
+          "departs_at": "2026-12-31T21:00:00Z",
           "effective_cost": 60000,
-          "flight_numbers": "KL642, KL1771",
+          "flight_numbers": "LX15, LX1348",
           "mixed_cabin_pct": null,
-          "program_points": 60000,
-          "remaining_seats": 5,
-          "seat_count_reliable": true,
+          "program_points": 59500,
+          "remaining_seats": 3,
+          "seat_count_reliable": false,
           "segments": [
             {
-              "aircraft": "781",
-              "arrives_at": "2026-12-31T06:00:00Z",
-              "departs_at": "2026-12-30T17:00:00Z",
-              "destination": "AMS",
-              "fare_class": "O",
-              "flight_number": "KL642",
-              "origin": "JFK"
-            },
-            {
-              "aircraft": "E90",
-              "arrives_at": "2026-12-31T09:25:00Z",
-              "departs_at": "2026-12-31T08:05:00Z",
-              "destination": "BER",
-              "fare_class": "J",
-              "flight_number": "KL1771",
-              "origin": "AMS"
-            }
-          ],
-          "stops": 1,
-          "tax_currency": "USD",
-          "tax_currency_symbol": null,
-          "taxes_minor_units": 35590,
-          "trip_id": "3DSRudOsw5qIqmr09PaNoVTCfhy"
-        },
-        {
-          "approx_amex_mr": 96000,
-          "arrives_at": "2026-12-31T13:30:00Z",
-          "cabin": "business",
-          "carriers": "KL, KL",
-          "departs_at": "2026-12-30T21:20:00Z",
-          "effective_cost": 96000,
-          "flight_numbers": "KL644, KL1777",
-          "mixed_cabin_pct": null,
-          "program_points": 95500,
-          "remaining_seats": 4,
-          "seat_count_reliable": true,
-          "segments": [
-            {
-              "aircraft": "781",
-              "arrives_at": "2026-12-31T10:30:00Z",
-              "departs_at": "2026-12-30T21:20:00Z",
-              "destination": "AMS",
-              "fare_class": "Z",
-              "flight_number": "KL644",
-              "origin": "JFK"
-            },
-            {
-              "aircraft": "E7W",
-              "arrives_at": "2026-12-31T13:30:00Z",
-              "departs_at": "2026-12-31T12:10:00Z",
-              "destination": "BER",
-              "fare_class": "J",
-              "flight_number": "KL1777",
-              "origin": "AMS"
-            }
-          ],
-          "stops": 1,
-          "tax_currency": "USD",
-          "tax_currency_symbol": null,
-          "taxes_minor_units": 35590,
-          "trip_id": "389Oydy1JOTpkiWYktiwYw9z11R"
-        },
-        {
-          "approx_amex_mr": 96000,
-          "arrives_at": "2026-12-31T11:40:00Z",
-          "cabin": "business",
-          "carriers": "AF, AF",
-          "departs_at": "2026-12-30T18:30:00Z",
-          "effective_cost": 96000,
-          "flight_numbers": "AF5, AF1734",
-          "mixed_cabin_pct": null,
-          "program_points": 95500,
-          "remaining_seats": 4,
-          "seat_count_reliable": true,
-          "segments": [
-            {
-              "aircraft": "77W",
-              "arrives_at": "2026-12-31T07:55:00Z",
-              "departs_at": "2026-12-30T18:30:00Z",
-              "destination": "CDG",
-              "fare_class": "Z",
-              "flight_number": "AF5",
+              "aircraft": "333",
+              "arrives_at": "2027-01-01T10:50:00Z",
+              "departs_at": "2026-12-31T21:00:00Z",
+              "destination": "ZRH",
+              "fare_class": "I",
+              "flight_number": "LX15",
               "origin": "JFK"
             },
             {
               "aircraft": "223",
-              "arrives_at": "2026-12-31T11:40:00Z",
-              "departs_at": "2026-12-31T09:50:00Z",
-              "destination": "BER",
-              "fare_class": "J",
-              "flight_number": "AF1734",
-              "origin": "CDG"
+              "arrives_at": "2027-01-01T13:45:00Z",
+              "departs_at": "2027-01-01T11:50:00Z",
+              "destination": "WAW",
+              "fare_class": "I",
+              "flight_number": "LX1348",
+              "origin": "ZRH"
             }
           ],
           "stops": 1,
           "tax_currency": "USD",
-          "tax_currency_symbol": null,
-          "taxes_minor_units": 34500,
-          "trip_id": "3F801NiPGejljLVMYZpMhOBzNnZ"
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 4940,
+          "trip_id": "3NHa60NTP8IwNF8iJoiHToPi3Jl"
         }
       ],
-      "updated_at": "2026-12-09T05:19:45.103209Z"
+      "updated_at": "2026-12-10T18:33:57.922538Z"
     },
     {
       "airlines": "AA, B6, BA",
       "approx_amex_mr": 62000,
-      "availability_id": "37oCDTi8u9DacgMk9g62iIO2BuY",
+      "availability_id": "37Wst0qt3UnlPyxFSTf8a1HO3uX",
       "business_available": true,
-      "date": "2026-12-30",
+      "date": "2026-12-24",
       "destination": "LHR",
       "destination_region": "Europe",
       "direct": true,
@@ -1031,79 +1347,50 @@
       "trips": [
         {
           "approx_amex_mr": 62000,
-          "arrives_at": "2026-12-31T09:15:00Z",
+          "arrives_at": "2026-12-25T06:20:00Z",
           "cabin": "business",
           "carriers": "AA",
-          "departs_at": "2026-12-30T21:00:00Z",
+          "departs_at": "2026-12-24T18:00:00Z",
           "effective_cost": 62000,
-          "flight_numbers": "AA104",
+          "flight_numbers": "AA100",
           "mixed_cabin_pct": null,
           "program_points": 62000,
-          "remaining_seats": 7,
-          "seat_count_reliable": false,
-          "segments": [
-            {
-              "aircraft": "77W",
-              "arrives_at": "2026-12-31T09:15:00Z",
-              "departs_at": "2026-12-30T21:00:00Z",
-              "destination": "LHR",
-              "fare_class": null,
-              "flight_number": "AA104",
-              "origin": "JFK"
-            }
-          ],
-          "stops": null,
-          "tax_currency": null,
-          "tax_currency_symbol": null,
-          "taxes_minor_units": null,
-          "trip_id": "3N4CtYDegefwtTeaxsaDPPfWrZN"
-        },
-        {
-          "approx_amex_mr": 62000,
-          "arrives_at": "2026-12-30T22:10:00Z",
-          "cabin": "business",
-          "carriers": "AA",
-          "departs_at": "2026-12-30T10:00:00Z",
-          "effective_cost": 62000,
-          "flight_numbers": "AA142",
-          "mixed_cabin_pct": null,
-          "program_points": 62000,
-          "remaining_seats": 7,
-          "seat_count_reliable": false,
-          "segments": [
-            {
-              "aircraft": "772",
-              "arrives_at": "2026-12-30T22:10:00Z",
-              "departs_at": "2026-12-30T10:00:00Z",
-              "destination": "LHR",
-              "fare_class": null,
-              "flight_number": "AA142",
-              "origin": "JFK"
-            }
-          ],
-          "stops": null,
-          "tax_currency": null,
-          "tax_currency_symbol": null,
-          "taxes_minor_units": null,
-          "trip_id": "3Muqb5R3URyqBL8Jb6EvoFJ2Ojc"
-        },
-        {
-          "approx_amex_mr": 78000,
-          "arrives_at": "2026-12-31T09:30:00Z",
-          "cabin": "business",
-          "carriers": "B6",
-          "departs_at": "2026-12-30T21:03:00Z",
-          "effective_cost": 78000,
-          "flight_numbers": "B67",
-          "mixed_cabin_pct": null,
-          "program_points": 78000,
           "remaining_seats": 2,
           "seat_count_reliable": false,
           "segments": [
             {
+              "aircraft": "77W",
+              "arrives_at": "2026-12-25T06:20:00Z",
+              "departs_at": "2026-12-24T18:00:00Z",
+              "destination": "LHR",
+              "fare_class": null,
+              "flight_number": "AA100",
+              "origin": "JFK"
+            }
+          ],
+          "stops": null,
+          "tax_currency": null,
+          "tax_currency_symbol": null,
+          "taxes_minor_units": null,
+          "trip_id": "3NHrMcMCAGhqtHhIXktrszK2OP5"
+        },
+        {
+          "approx_amex_mr": 78000,
+          "arrives_at": "2026-12-25T09:30:00Z",
+          "cabin": "business",
+          "carriers": "B6",
+          "departs_at": "2026-12-24T21:03:00Z",
+          "effective_cost": 78000,
+          "flight_numbers": "B67",
+          "mixed_cabin_pct": null,
+          "program_points": 78000,
+          "remaining_seats": 1,
+          "seat_count_reliable": false,
+          "segments": [
+            {
               "aircraft": "32Q",
-              "arrives_at": "2026-12-31T09:30:00Z",
-              "departs_at": "2026-12-30T21:03:00Z",
+              "arrives_at": "2026-12-25T09:30:00Z",
+              "departs_at": "2026-12-24T21:03:00Z",
               "destination": "LHR",
               "fare_class": null,
               "flight_number": "B67",
@@ -1114,49 +1401,28 @@
           "tax_currency": null,
           "tax_currency_symbol": null,
           "taxes_minor_units": null,
-          "trip_id": "3NEoAAW8Oil1k5KgZ8OVnCOJCS2"
-        }
-      ],
-      "updated_at": "2026-12-09T21:31:04.533447Z"
-    },
-    {
-      "airlines": "AA",
-      "approx_amex_mr": 62000,
-      "availability_id": "37qdHdxyCtm7wiMV02Ye5phppYF",
-      "business_available": true,
-      "date": "2026-12-31",
-      "destination": "MAD",
-      "destination_region": "Europe",
-      "direct": true,
-      "effective_cost": 62000,
-      "funding": "AmEx Membership Rewards",
-      "origin": "JFK",
-      "program": "Qatar Airways Privilege Club",
-      "program_points": 62000,
-      "remaining_seats": 7,
-      "seat_count_reliable": false,
-      "source": "qatar",
-      "trips": [
+          "trip_id": "3MxrFuGmBDragcE6Cw5hDUZrkpw"
+        },
         {
-          "approx_amex_mr": 62000,
-          "arrives_at": "2027-01-01T08:50:00Z",
+          "approx_amex_mr": 99000,
+          "arrives_at": "2026-12-25T11:10:00Z",
           "cabin": "business",
-          "carriers": "AA",
-          "departs_at": "2026-12-31T19:35:00Z",
-          "effective_cost": 62000,
-          "flight_numbers": "AA94",
+          "carriers": "BA",
+          "departs_at": "2026-12-24T23:20:00Z",
+          "effective_cost": 99000,
+          "flight_numbers": "BA182",
           "mixed_cabin_pct": null,
-          "program_points": 62000,
-          "remaining_seats": 7,
+          "program_points": 99000,
+          "remaining_seats": 9,
           "seat_count_reliable": false,
           "segments": [
             {
-              "aircraft": "772",
-              "arrives_at": "2027-01-01T08:50:00Z",
-              "departs_at": "2026-12-31T19:35:00Z",
-              "destination": "MAD",
+              "aircraft": "777",
+              "arrives_at": "2026-12-25T11:10:00Z",
+              "departs_at": "2026-12-24T23:20:00Z",
+              "destination": "LHR",
               "fare_class": null,
-              "flight_number": "AA94",
+              "flight_number": "BA182",
               "origin": "JFK"
             }
           ],
@@ -1164,10 +1430,10 @@
           "tax_currency": null,
           "tax_currency_symbol": null,
           "taxes_minor_units": null,
-          "trip_id": "3Ls3xnyoftE7yTzzzUOsatoUa0X"
+          "trip_id": "3NCl1vh1hp6RbeYn8glFjrrbQFI"
         }
       ],
-      "updated_at": "2026-12-09T15:44:44.07005Z"
+      "updated_at": "2026-12-10T14:59:46.450901Z"
     }
   ],
   "criteria": {
@@ -1249,10 +1515,10 @@
       "JFK",
       "LGA"
     ],
-    "start_date": "2026-12-10",
+    "start_date": "2026-12-11",
     "trip_focus": "solo hiking"
   },
-  "generated_at": "2026-12-10T01:36:30.176164+00:00",
+  "generated_at": "2026-12-11T04:31:48.095895+00:00",
   "notes": [
     "Uses Seats.aero cached availability, not live airline search.",
     "The scanner reuses one server-filtered NYC-to-Europe gateway snapshot for both watches and performs at most 24 trip-detail lookups total.",
