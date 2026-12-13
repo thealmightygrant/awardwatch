@@ -33,7 +33,7 @@
     ],
     "return_origins": "any Europe airport represented in Seats.aero regional cache"
   },
-  "generated_at": "2026-12-12T04:22:30.164602+00:00",
+  "generated_at": "2026-12-13T03:03:58.334342+00:00",
   "notes": [
     "The return is deliberately open-jaw: it can leave from a different European city after the UK portion.",
     "This watch requires at least two reported business-class seats in both directions.",
@@ -136,11 +136,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 16030,
+          "taxes_minor_units": 16050,
           "trip_id": "3MXRK6t2nnhNHxJXkvsZSF8HZbP"
         }
       ],
-      "updated_at": "2026-12-05T15:40:25.636338Z"
+      "updated_at": "2026-12-12T17:04:03.969857Z"
     },
     {
       "airlines": "MS",
@@ -508,7 +508,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 14500,
+          "taxes_minor_units": 14550,
           "trip_id": "3L1dwvlKpNPB92udzKfzst8sKNN"
         },
         {
@@ -544,7 +544,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 14500,
+          "taxes_minor_units": 14550,
           "trip_id": "3L1dwtTTKQWA5ZSpkLtKf5CPWWk"
         },
         {
@@ -580,11 +580,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 14500,
+          "taxes_minor_units": 14550,
           "trip_id": "3L1dwwuaggmG2xVKSgbIdYyDSwj"
         }
       ],
-      "updated_at": "2026-12-11T13:16:29.800107Z"
+      "updated_at": "2026-12-12T09:35:11.473569Z"
     }
   ],
   "source": "Seats.aero cached availability",
