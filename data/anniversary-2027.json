@@ -33,7 +33,7 @@
     ],
     "return_origins": "any Europe airport represented in Seats.aero regional cache"
   },
-  "generated_at": "2026-12-13T03:03:58.334342+00:00",
+  "generated_at": "2026-12-14T02:33:32.066758+00:00",
   "notes": [
     "The return is deliberately open-jaw: it can leave from a different European city after the UK portion.",
     "This watch requires at least two reported business-class seats in both directions.",
@@ -86,11 +86,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 17920,
+          "taxes_minor_units": 18040,
           "trip_id": "3L8KxnIDTCIvihp3W1x4EAIEnR6"
         }
       ],
-      "updated_at": "2026-12-09T06:41:17.614328Z"
+      "updated_at": "2026-12-13T16:53:47.535979Z"
     },
     {
       "airlines": "MS",
@@ -140,7 +140,7 @@
           "trip_id": "3MXRK6t2nnhNHxJXkvsZSF8HZbP"
         }
       ],
-      "updated_at": "2026-12-12T17:04:03.969857Z"
+      "updated_at": "2026-12-14T00:27:23.560195Z"
     },
     {
       "airlines": "MS",
@@ -186,11 +186,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 13230,
+          "taxes_minor_units": 13310,
           "trip_id": "3L3aIA83m1oxdcIKjt1WgpaZGKg"
         }
       ],
-      "updated_at": "2026-12-09T02:24:03.884263Z"
+      "updated_at": "2026-12-14T00:00:54.013352Z"
     },
     {
       "airlines": "MS",
@@ -236,7 +236,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15120,
+          "taxes_minor_units": 15190,
           "trip_id": "3LrD6eVsjWwa11VSticZOVAx89J"
         },
         {
@@ -272,7 +272,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15120,
+          "taxes_minor_units": 15190,
           "trip_id": "3MiXmPcFhxUva5E1iAY0Xvxy8tW"
         },
         {
@@ -308,11 +308,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15120,
+          "taxes_minor_units": 15190,
           "trip_id": "3M5Xg6h0YHc0u3CQLMKUkKT4Lte"
         }
       ],
-      "updated_at": "2026-12-10T20:50:16.138731Z"
+      "updated_at": "2026-12-14T00:27:48.412274Z"
     },
     {
       "airlines": "MS",
@@ -358,11 +358,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 21760,
+          "taxes_minor_units": 21860,
           "trip_id": "3KqQRmokPxIkm6lNMoAjBqn4edW"
         }
       ],
-      "updated_at": "2026-12-07T20:25:09.954489Z"
+      "updated_at": "2026-12-13T11:20:05.540455Z"
     },
     {
       "airlines": "MS",
@@ -408,11 +408,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 17810,
+          "taxes_minor_units": 17900,
           "trip_id": "3KqRd7U5tcVRlyhjbH7kSZbl30f"
         }
       ],
-      "updated_at": "2026-12-07T20:33:11.976037Z"
+      "updated_at": "2026-12-13T13:54:04.822795Z"
     },
     {
       "airlines": "MS",
@@ -458,11 +458,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 16540,
+          "taxes_minor_units": 16560,
           "trip_id": "3MYHwDrhaJajXEycibigwvFRl64"
         }
       ],
-      "updated_at": "2026-12-07T20:43:05.517167Z"
+      "updated_at": "2026-12-13T12:59:55.781525Z"
     },
     {
       "airlines": "MS",
@@ -475,42 +475,6 @@
       "remaining_seats": 2,
       "source": "aeroplan",
       "trips": [
-        {
-          "arrives_at": "2027-10-03T10:25:00Z",
-          "cabin": "business",
-          "carriers": "MS",
-          "departs_at": "2027-10-02T03:50:00Z",
-          "flight_numbers": "MS746, MS985",
-          "mixed_cabin_pct": null,
-          "points": 90000,
-          "remaining_seats": 2,
-          "segments": [
-            {
-              "aircraft": "7M8",
-              "arrives_at": "2027-10-02T06:10:00Z",
-              "departs_at": "2027-10-02T03:50:00Z",
-              "destination": "CAI",
-              "fare_class": "I",
-              "flight_number": "MS746",
-              "origin": "IST"
-            },
-            {
-              "aircraft": "789",
-              "arrives_at": "2027-10-03T10:25:00Z",
-              "departs_at": "2027-10-03T05:50:00Z",
-              "destination": "JFK",
-              "fare_class": "I",
-              "flight_number": "MS985",
-              "origin": "CAI"
-            }
-          ],
-          "source": "aeroplan",
-          "stops": 1,
-          "tax_currency": "CAD",
-          "tax_currency_symbol": "$",
-          "taxes_minor_units": 14550,
-          "trip_id": "3L1dwvlKpNPB92udzKfzst8sKNN"
-        },
         {
           "arrives_at": "2027-10-03T10:25:00Z",
           "cabin": "business",
@@ -551,6 +515,42 @@
           "arrives_at": "2027-10-03T10:25:00Z",
           "cabin": "business",
           "carriers": "MS",
+          "departs_at": "2027-10-02T03:50:00Z",
+          "flight_numbers": "MS746, MS985",
+          "mixed_cabin_pct": null,
+          "points": 90000,
+          "remaining_seats": 2,
+          "segments": [
+            {
+              "aircraft": "7M8",
+              "arrives_at": "2027-10-02T06:10:00Z",
+              "departs_at": "2027-10-02T03:50:00Z",
+              "destination": "CAI",
+              "fare_class": "I",
+              "flight_number": "MS746",
+              "origin": "IST"
+            },
+            {
+              "aircraft": "789",
+              "arrives_at": "2027-10-03T10:25:00Z",
+              "departs_at": "2027-10-03T05:50:00Z",
+              "destination": "JFK",
+              "fare_class": "I",
+              "flight_number": "MS985",
+              "origin": "CAI"
+            }
+          ],
+          "source": "aeroplan",
+          "stops": 1,
+          "tax_currency": "CAD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 14550,
+          "trip_id": "3L1dwvlKpNPB92udzKfzst8sKNN"
+        },
+        {
+          "arrives_at": "2027-10-03T10:25:00Z",
+          "cabin": "business",
+          "carriers": "MS",
           "departs_at": "2027-10-02T18:35:00Z",
           "flight_numbers": "MS736, MS985",
           "mixed_cabin_pct": null,
@@ -584,7 +584,7 @@
           "trip_id": "3L1dwwuaggmG2xVKSgbIdYyDSwj"
         }
       ],
-      "updated_at": "2026-12-12T09:35:11.473569Z"
+      "updated_at": "2026-12-13T18:15:34.955652Z"
     }
   ],
   "source": "Seats.aero cached availability",
