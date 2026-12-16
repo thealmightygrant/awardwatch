@@ -33,7 +33,7 @@
     ],
     "return_origins": "any Europe airport represented in Seats.aero regional cache"
   },
-  "generated_at": "2026-12-15T08:48:08.486373+00:00",
+  "generated_at": "2026-12-16T05:06:15.703761+00:00",
   "notes": [
     "The return is deliberately open-jaw: it can leave from a different European city after the UK portion.",
     "This watch requires at least two reported business-class seats in both directions.",
@@ -236,7 +236,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15190,
+          "taxes_minor_units": 15200,
           "trip_id": "3LrD6eVsjWwa11VSticZOVAx89J"
         },
         {
@@ -272,7 +272,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15190,
+          "taxes_minor_units": 15200,
           "trip_id": "3MiXmPcFhxUva5E1iAY0Xvxy8tW"
         },
         {
@@ -308,11 +308,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15190,
+          "taxes_minor_units": 15200,
           "trip_id": "3M5Xg6h0YHc0u3CQLMKUkKT4Lte"
         }
       ],
-      "updated_at": "2026-12-14T12:32:52.593866Z"
+      "updated_at": "2026-12-15T20:27:02.286978Z"
     },
     {
       "airlines": "MS",
@@ -508,7 +508,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 14550,
+          "taxes_minor_units": 14560,
           "trip_id": "3L1dwtTTKQWA5ZSpkLtKf5CPWWk"
         },
         {
@@ -544,7 +544,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 14550,
+          "taxes_minor_units": 14560,
           "trip_id": "3L1dwvlKpNPB92udzKfzst8sKNN"
         },
         {
@@ -580,11 +580,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 14550,
+          "taxes_minor_units": 14560,
           "trip_id": "3L1dwwuaggmG2xVKSgbIdYyDSwj"
         }
       ],
-      "updated_at": "2026-12-13T18:15:34.955652Z"
+      "updated_at": "2026-12-16T00:27:39.747884Z"
     }
   ],
   "source": "Seats.aero cached availability",
