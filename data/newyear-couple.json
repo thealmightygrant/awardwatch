@@ -44,7 +44,7 @@
   },
   "destinations": [],
   "destinations_with_matching_two_seat_return": 0,
-  "generated_at": "2026-12-16T05:06:14.281407+00:00",
+  "generated_at": "2026-12-16T20:21:51.458900+00:00",
   "notes": [
     "Uses Seats.aero cached availability, not live airline search.",
     "For AmEx-transferable programs, the <100k threshold is applied to approximate Membership Rewards required after the standard transfer ratio; United uses United miles.",
