@@ -4,85 +4,6 @@
     {
       "airlines": "VS",
       "approx_amex_mr": 29000,
-      "availability_id": "3Ads6ABAY9dUVhWEpMpnnHoAxzp",
-      "business_available": true,
-      "date": "2027-02-01",
-      "destination": "LHR",
-      "destination_region": "Europe",
-      "direct": true,
-      "effective_cost": 29000,
-      "funding": "AmEx Membership Rewards",
-      "origin": "JFK",
-      "program": "Virgin Atlantic Flying Club",
-      "program_points": 29000,
-      "remaining_seats": 9,
-      "seat_count_reliable": true,
-      "source": "virginatlantic",
-      "trips": [
-        {
-          "approx_amex_mr": 29000,
-          "arrives_at": "2027-02-02T06:20:00Z",
-          "cabin": "business",
-          "carriers": "VS",
-          "departs_at": "2027-02-01T18:00:00Z",
-          "effective_cost": 29000,
-          "flight_numbers": "VS4",
-          "mixed_cabin_pct": null,
-          "program_points": 29000,
-          "remaining_seats": 9,
-          "seat_count_reliable": true,
-          "segments": [
-            {
-              "aircraft": "339",
-              "arrives_at": "2027-02-02T06:20:00Z",
-              "departs_at": "2027-02-01T18:00:00Z",
-              "destination": "LHR",
-              "fare_class": "G",
-              "flight_number": "VS4",
-              "origin": "JFK"
-            }
-          ],
-          "stops": null,
-          "tax_currency": "USD",
-          "tax_currency_symbol": "$",
-          "taxes_minor_units": 67100,
-          "trip_id": "3M8MzAaDbOv2pCnXe1wdCqUBRzX"
-        },
-        {
-          "approx_amex_mr": 29000,
-          "arrives_at": "2027-02-02T09:25:00Z",
-          "cabin": "business",
-          "carriers": "VS",
-          "departs_at": "2027-02-01T21:25:00Z",
-          "effective_cost": 29000,
-          "flight_numbers": "VS10",
-          "mixed_cabin_pct": null,
-          "program_points": 29000,
-          "remaining_seats": 9,
-          "seat_count_reliable": true,
-          "segments": [
-            {
-              "aircraft": "351",
-              "arrives_at": "2027-02-02T09:25:00Z",
-              "departs_at": "2027-02-01T21:25:00Z",
-              "destination": "LHR",
-              "fare_class": "G",
-              "flight_number": "VS10",
-              "origin": "JFK"
-            }
-          ],
-          "stops": null,
-          "tax_currency": "USD",
-          "tax_currency_symbol": "$",
-          "taxes_minor_units": 67100,
-          "trip_id": "3M8MzAqLmILYwz0hQi98MCLgtc1"
-        }
-      ],
-      "updated_at": "2026-12-17T14:41:18.300198Z"
-    },
-    {
-      "airlines": "VS",
-      "approx_amex_mr": 29000,
       "availability_id": "3AgjvBDH2czmZAOsAP9I3zFT9Gj",
       "business_available": true,
       "date": "2027-02-02",
@@ -133,6 +54,56 @@
     {
       "airlines": "VS",
       "approx_amex_mr": 29000,
+      "availability_id": "3Aja8uY63jvcM2WYyFUm6OAUG7Z",
+      "business_available": true,
+      "date": "2027-02-03",
+      "destination": "LHR",
+      "destination_region": "Europe",
+      "direct": true,
+      "effective_cost": 29000,
+      "funding": "AmEx Membership Rewards",
+      "origin": "JFK",
+      "program": "Virgin Atlantic Flying Club",
+      "program_points": 29000,
+      "remaining_seats": 9,
+      "seat_count_reliable": true,
+      "source": "virginatlantic",
+      "trips": [
+        {
+          "approx_amex_mr": 29000,
+          "arrives_at": "2027-02-03T20:10:00Z",
+          "cabin": "business",
+          "carriers": "VS",
+          "departs_at": "2027-02-03T08:00:00Z",
+          "effective_cost": 29000,
+          "flight_numbers": "VS26",
+          "mixed_cabin_pct": null,
+          "program_points": 29000,
+          "remaining_seats": 9,
+          "seat_count_reliable": true,
+          "segments": [
+            {
+              "aircraft": "339",
+              "arrives_at": "2027-02-03T20:10:00Z",
+              "departs_at": "2027-02-03T08:00:00Z",
+              "destination": "LHR",
+              "fare_class": "G",
+              "flight_number": "VS26",
+              "origin": "JFK"
+            }
+          ],
+          "stops": null,
+          "tax_currency": "USD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 66800,
+          "trip_id": "3M8MzBcPYyiOC3PFNUfdZNspx2k"
+        }
+      ],
+      "updated_at": "2026-12-18T14:25:04.534546Z"
+    },
+    {
+      "airlines": "VS",
+      "approx_amex_mr": 29000,
       "availability_id": "3CbHrfx6ugAEStFnuKXNqEN9xJt",
       "business_available": true,
       "date": "2027-03-16",
@@ -174,11 +145,11 @@
           "stops": null,
           "tax_currency": "USD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 67310,
+          "taxes_minor_units": 67100,
           "trip_id": "3MArZDrxv0FM1OHqa4bhVo3NPKb"
         }
       ],
-      "updated_at": "2026-12-17T04:15:37.991021Z"
+      "updated_at": "2026-12-18T01:51:24.852098Z"
     },
     {
       "airlines": "VS",
@@ -194,7 +165,7 @@
       "origin": "JFK",
       "program": "Virgin Atlantic Flying Club",
       "program_points": 29000,
-      "remaining_seats": 8,
+      "remaining_seats": 7,
       "seat_count_reliable": true,
       "source": "virginatlantic",
       "trips": [
@@ -208,7 +179,7 @@
           "flight_numbers": "VS128",
           "mixed_cabin_pct": null,
           "program_points": 29000,
-          "remaining_seats": 8,
+          "remaining_seats": 7,
           "seat_count_reliable": true,
           "segments": [
             {
@@ -228,14 +199,14 @@
           "trip_id": "3GmxJaa37CBdixuqmBdsnEXB9na"
         }
       ],
-      "updated_at": "2026-12-17T13:49:30.09372Z"
+      "updated_at": "2026-12-18T03:42:36.203037Z"
     },
     {
       "airlines": "KL, VS",
       "approx_amex_mr": 37000,
-      "availability_id": "3Adrl6BLZKnBBd8zJkrByvDXAaX",
+      "availability_id": "3A0ajfWSFqccrpiCkxQqYVQADCz",
       "business_available": true,
-      "date": "2027-02-01",
+      "date": "2027-01-18",
       "destination": "AMS",
       "destination_region": "Europe",
       "direct": false,
@@ -250,82 +221,103 @@
       "trips": [
         {
           "approx_amex_mr": 37000,
-          "arrives_at": "2027-02-02T11:05:00Z",
+          "arrives_at": "2027-01-19T16:00:00Z",
           "cabin": "business",
           "carriers": "VS, KL",
-          "departs_at": "2027-02-01T18:00:00Z",
+          "departs_at": "2027-01-18T21:40:00Z",
           "effective_cost": 37000,
-          "flight_numbers": "VS4, KL1002",
+          "flight_numbers": "VS128, KL1034",
           "mixed_cabin_pct": null,
           "program_points": 37000,
           "remaining_seats": 9,
           "seat_count_reliable": true,
           "segments": [
             {
-              "aircraft": "339",
-              "arrives_at": "2027-02-02T06:20:00Z",
-              "departs_at": "2027-02-01T18:00:00Z",
-              "destination": "LHR",
+              "aircraft": "333",
+              "arrives_at": "2027-01-19T09:40:00Z",
+              "departs_at": "2027-01-18T21:40:00Z",
+              "destination": "MAN",
               "fare_class": "O",
-              "flight_number": "VS4",
-              "origin": "JFK"
-            },
-            {
-              "aircraft": "295",
-              "arrives_at": "2027-02-02T11:05:00Z",
-              "departs_at": "2027-02-02T08:40:00Z",
-              "destination": "AMS",
-              "fare_class": "O",
-              "flight_number": "KL1002",
-              "origin": "LHR"
-            }
-          ],
-          "stops": 1,
-          "tax_currency": "USD",
-          "tax_currency_symbol": "$",
-          "taxes_minor_units": 69430,
-          "trip_id": "3N4sZF7N29V79ymv5s2MdHxZcF7"
-        },
-        {
-          "approx_amex_mr": 37000,
-          "arrives_at": "2027-02-02T14:05:00Z",
-          "cabin": "business",
-          "carriers": "VS, KL",
-          "departs_at": "2027-02-01T21:25:00Z",
-          "effective_cost": 37000,
-          "flight_numbers": "VS10, KL1006",
-          "mixed_cabin_pct": null,
-          "program_points": 37000,
-          "remaining_seats": 5,
-          "seat_count_reliable": true,
-          "segments": [
-            {
-              "aircraft": "351",
-              "arrives_at": "2027-02-02T09:25:00Z",
-              "departs_at": "2027-02-01T21:25:00Z",
-              "destination": "LHR",
-              "fare_class": "O",
-              "flight_number": "VS10",
+              "flight_number": "VS128",
               "origin": "JFK"
             },
             {
               "aircraft": "32Q",
-              "arrives_at": "2027-02-02T14:05:00Z",
-              "departs_at": "2027-02-02T11:45:00Z",
+              "arrives_at": "2027-01-19T16:00:00Z",
+              "departs_at": "2027-01-19T13:40:00Z",
               "destination": "AMS",
               "fare_class": "O",
-              "flight_number": "KL1006",
-              "origin": "LHR"
+              "flight_number": "KL1034",
+              "origin": "MAN"
             }
           ],
           "stops": 1,
           "tax_currency": "USD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 69430,
-          "trip_id": "3N4sZDfrixYRjXojYNMa9VcjCsK"
+          "taxes_minor_units": 70310,
+          "trip_id": "3NaDOdFaZHdiLKqGqWEehxvJDdZ"
         }
       ],
-      "updated_at": "2026-12-16T12:19:06.91406Z"
+      "updated_at": "2026-12-18T16:31:47.605382Z"
+    },
+    {
+      "airlines": "KL, VS",
+      "approx_amex_mr": 37000,
+      "availability_id": "3Af928aZwloFv7whAGFkhDP3Y7v",
+      "business_available": true,
+      "date": "2027-02-02",
+      "destination": "AMS",
+      "destination_region": "Europe",
+      "direct": false,
+      "effective_cost": 37000,
+      "funding": "AmEx Membership Rewards",
+      "origin": "JFK",
+      "program": "Virgin Atlantic Flying Club",
+      "program_points": 37000,
+      "remaining_seats": 9,
+      "seat_count_reliable": true,
+      "source": "virginatlantic",
+      "trips": [
+        {
+          "approx_amex_mr": 37000,
+          "arrives_at": "2027-02-03T16:00:00Z",
+          "cabin": "business",
+          "carriers": "VS, KL",
+          "departs_at": "2027-02-02T21:40:00Z",
+          "effective_cost": 37000,
+          "flight_numbers": "VS128, KL1034",
+          "mixed_cabin_pct": null,
+          "program_points": 37000,
+          "remaining_seats": 9,
+          "seat_count_reliable": true,
+          "segments": [
+            {
+              "aircraft": "333",
+              "arrives_at": "2027-02-03T09:40:00Z",
+              "departs_at": "2027-02-02T21:40:00Z",
+              "destination": "MAN",
+              "fare_class": "O",
+              "flight_number": "VS128",
+              "origin": "JFK"
+            },
+            {
+              "aircraft": "73H",
+              "arrives_at": "2027-02-03T16:00:00Z",
+              "departs_at": "2027-02-03T13:40:00Z",
+              "destination": "AMS",
+              "fare_class": "O",
+              "flight_number": "KL1034",
+              "origin": "MAN"
+            }
+          ],
+          "stops": 1,
+          "tax_currency": "USD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 70310,
+          "trip_id": "3N4IzDx8xwU8oK6IaohP4745IBz"
+        }
+      ],
+      "updated_at": "2026-12-18T10:13:20.469901Z"
     },
     {
       "airlines": "KL, VS",
@@ -380,70 +372,11 @@
           "stops": 1,
           "tax_currency": "USD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 70620,
+          "taxes_minor_units": 70310,
           "trip_id": "3N0eyVDauN8vMhFgOhLUlRKctaN"
         }
       ],
-      "updated_at": "2026-12-17T12:24:21.215518Z"
-    },
-    {
-      "airlines": "AF, VS",
-      "approx_amex_mr": 37000,
-      "availability_id": "3AxmfpFqW5YvbFkVVTfppb7yu23",
-      "business_available": true,
-      "date": "2027-02-08",
-      "destination": "CDG",
-      "destination_region": "Europe",
-      "direct": false,
-      "effective_cost": 37000,
-      "funding": "AmEx Membership Rewards",
-      "origin": "JFK",
-      "program": "Virgin Atlantic Flying Club",
-      "program_points": 37000,
-      "remaining_seats": 2,
-      "seat_count_reliable": true,
-      "source": "virginatlantic",
-      "trips": [
-        {
-          "approx_amex_mr": 37000,
-          "arrives_at": "2027-02-09T13:50:00Z",
-          "cabin": "business",
-          "carriers": "VS, AF",
-          "departs_at": "2027-02-08T21:25:00Z",
-          "effective_cost": 37000,
-          "flight_numbers": "VS10, AF1581",
-          "mixed_cabin_pct": null,
-          "program_points": 37000,
-          "remaining_seats": 2,
-          "seat_count_reliable": true,
-          "segments": [
-            {
-              "aircraft": "339",
-              "arrives_at": "2027-02-09T09:25:00Z",
-              "departs_at": "2027-02-08T21:25:00Z",
-              "destination": "LHR",
-              "fare_class": "O",
-              "flight_number": "VS10",
-              "origin": "JFK"
-            },
-            {
-              "aircraft": "223",
-              "arrives_at": "2027-02-09T13:50:00Z",
-              "departs_at": "2027-02-09T11:30:00Z",
-              "destination": "CDG",
-              "fare_class": "O",
-              "flight_number": "AF1581",
-              "origin": "LHR"
-            }
-          ],
-          "stops": 1,
-          "tax_currency": "USD",
-          "tax_currency_symbol": "$",
-          "taxes_minor_units": 69430,
-          "trip_id": "3NOg9eVvU8oakWYtbwCdQU6oCrm"
-        }
-      ],
-      "updated_at": "2026-12-17T03:45:05.133189Z"
+      "updated_at": "2026-12-18T12:39:24.075663Z"
     },
     {
       "airlines": "AF",
@@ -489,11 +422,11 @@
           "stops": null,
           "tax_currency": "USD",
           "tax_currency_symbol": null,
-          "taxes_minor_units": 32370,
+          "taxes_minor_units": 32260,
           "trip_id": "3BKc07quQTXBQSSrLxXgvlwETeu"
         }
       ],
-      "updated_at": "2026-12-17T16:18:22.521688Z"
+      "updated_at": "2026-12-18T14:24:07.853948Z"
     },
     {
       "airlines": "AF, DL, VS",
@@ -548,7 +481,7 @@
           "stops": 1,
           "tax_currency": "USD",
           "tax_currency_symbol": null,
-          "taxes_minor_units": 34210,
+          "taxes_minor_units": 34090,
           "trip_id": "3KhG48xZoNyamLbAGKfaQyazCYW"
         },
         {
@@ -586,7 +519,7 @@
           "stops": 1,
           "tax_currency": "USD",
           "tax_currency_symbol": null,
-          "taxes_minor_units": 34210,
+          "taxes_minor_units": 34090,
           "trip_id": "3KhG4Eiz5yrtOxbUxp2I2B8CW6c"
         },
         {
@@ -599,7 +532,7 @@
           "flight_numbers": "DL5718, VS12",
           "mixed_cabin_pct": null,
           "program_points": 80500,
-          "remaining_seats": 7,
+          "remaining_seats": 6,
           "seat_count_reliable": true,
           "segments": [
             {
@@ -624,11 +557,11 @@
           "stops": 1,
           "tax_currency": "USD",
           "tax_currency_symbol": null,
-          "taxes_minor_units": 23150,
+          "taxes_minor_units": 23080,
           "trip_id": "3NRUUJbm9pqcvcW31sMsBQOZi9p"
         }
       ],
-      "updated_at": "2026-12-17T16:58:30.287965Z"
+      "updated_at": "2026-12-18T13:06:13.205306Z"
     },
     {
       "airlines": "SK, VS",
@@ -692,9 +625,9 @@
     {
       "airlines": "SK, VS",
       "approx_amex_mr": 45000,
-      "availability_id": "3AdrmChJDKIgqyNe9tBh4ee8ffd",
+      "availability_id": "3Axwa47M2kURzN4oWQJq1GFKfDJ",
       "business_available": true,
-      "date": "2027-02-01",
+      "date": "2027-02-08",
       "destination": "CPH",
       "destination_region": "Europe",
       "direct": false,
@@ -709,10 +642,10 @@
       "trips": [
         {
           "approx_amex_mr": 45000,
-          "arrives_at": "2027-02-02T13:10:00Z",
+          "arrives_at": "2027-02-09T13:10:00Z",
           "cabin": "business",
           "carriers": "VS, SK",
-          "departs_at": "2027-02-01T18:00:00Z",
+          "departs_at": "2027-02-08T18:00:00Z",
           "effective_cost": 45000,
           "flight_numbers": "VS4, SK502",
           "mixed_cabin_pct": null,
@@ -721,9 +654,9 @@
           "seat_count_reliable": true,
           "segments": [
             {
-              "aircraft": "339",
-              "arrives_at": "2027-02-02T06:20:00Z",
-              "departs_at": "2027-02-01T18:00:00Z",
+              "aircraft": "351",
+              "arrives_at": "2027-02-09T06:20:00Z",
+              "departs_at": "2027-02-08T18:00:00Z",
               "destination": "LHR",
               "fare_class": "I",
               "flight_number": "VS4",
@@ -731,8 +664,8 @@
             },
             {
               "aircraft": "32N",
-              "arrives_at": "2027-02-02T13:10:00Z",
-              "departs_at": "2027-02-02T10:20:00Z",
+              "arrives_at": "2027-02-09T13:10:00Z",
+              "departs_at": "2027-02-09T10:20:00Z",
               "destination": "CPH",
               "fare_class": "I",
               "flight_number": "SK502",
@@ -742,76 +675,96 @@
           "stops": 1,
           "tax_currency": "USD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 69430,
-          "trip_id": "3JiQ3FWyHuCkvRP9CkA6i9Qvsvp"
+          "taxes_minor_units": 69210,
+          "trip_id": "3N2LinMhoX20BmMrn78RZSqVwKo"
         }
       ],
-      "updated_at": "2026-12-17T04:26:01.394919Z"
+      "updated_at": "2026-12-17T19:39:06.379722Z"
     },
     {
-      "airlines": "SK, VS",
-      "approx_amex_mr": 45000,
-      "availability_id": "3CHV92JDm6PgUusbOh2IqtzBPLn",
+      "airlines": "VS",
+      "approx_amex_mr": 46000,
+      "availability_id": "3AYWrijrhbUzQwUCFtsIMyl2zUI",
       "business_available": true,
-      "date": "2027-03-09",
-      "destination": "OSL",
+      "date": "2027-01-30",
+      "destination": "LHR",
       "destination_region": "Europe",
-      "direct": false,
-      "effective_cost": 45000,
+      "direct": true,
+      "effective_cost": 46000,
       "funding": "AmEx Membership Rewards",
       "origin": "JFK",
       "program": "Virgin Atlantic Flying Club",
-      "program_points": 44500,
-      "remaining_seats": 2,
+      "program_points": 46000,
+      "remaining_seats": 9,
       "seat_count_reliable": true,
       "source": "virginatlantic",
       "trips": [
         {
-          "approx_amex_mr": 45000,
-          "arrives_at": "2027-03-10T15:55:00Z",
+          "approx_amex_mr": 46000,
+          "arrives_at": "2027-01-31T06:20:00Z",
           "cabin": "business",
-          "carriers": "VS, SK",
-          "departs_at": "2027-03-09T21:40:00Z",
-          "effective_cost": 45000,
-          "flight_numbers": "VS128, SK4608",
+          "carriers": "VS",
+          "departs_at": "2027-01-30T18:00:00Z",
+          "effective_cost": 46000,
+          "flight_numbers": "VS4",
           "mixed_cabin_pct": null,
-          "program_points": 44500,
-          "remaining_seats": 2,
+          "program_points": 46000,
+          "remaining_seats": 9,
           "seat_count_reliable": true,
           "segments": [
             {
-              "aircraft": "333",
-              "arrives_at": "2027-03-10T09:40:00Z",
-              "departs_at": "2027-03-09T21:40:00Z",
-              "destination": "MAN",
-              "fare_class": "I",
-              "flight_number": "VS128",
+              "aircraft": "351",
+              "arrives_at": "2027-01-31T06:20:00Z",
+              "departs_at": "2027-01-30T18:00:00Z",
+              "destination": "LHR",
+              "fare_class": "G",
+              "flight_number": "VS4",
               "origin": "JFK"
-            },
-            {
-              "aircraft": "32N",
-              "arrives_at": "2027-03-10T15:55:00Z",
-              "departs_at": "2027-03-10T12:55:00Z",
-              "destination": "OSL",
-              "fare_class": "I",
-              "flight_number": "SK4608",
-              "origin": "MAN"
             }
           ],
-          "stops": 1,
+          "stops": null,
           "tax_currency": "USD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 70840,
-          "trip_id": "3Gee3KRseKooc63IGSv2MZvmFeK"
+          "taxes_minor_units": 67100,
+          "trip_id": "3M9R7QQTrJwE8dF4GsotwA0nl05"
+        },
+        {
+          "approx_amex_mr": 82000,
+          "arrives_at": "2027-01-31T07:15:00Z",
+          "cabin": "business",
+          "carriers": "VS",
+          "departs_at": "2027-01-30T19:01:00Z",
+          "effective_cost": 82000,
+          "flight_numbers": "VS46",
+          "mixed_cabin_pct": null,
+          "program_points": 82000,
+          "remaining_seats": 9,
+          "seat_count_reliable": true,
+          "segments": [
+            {
+              "aircraft": "339",
+              "arrives_at": "2027-01-31T07:15:00Z",
+              "departs_at": "2027-01-30T19:01:00Z",
+              "destination": "LHR",
+              "fare_class": "G",
+              "flight_number": "VS46",
+              "origin": "JFK"
+            }
+          ],
+          "stops": null,
+          "tax_currency": "USD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 67100,
+          "trip_id": "3M9R7SCxzZw59wP5alZ15oWYQGR"
         }
       ],
-      "updated_at": "2026-12-17T02:02:52.114521Z"
+      "updated_at": "2026-12-17T21:14:05.093675Z"
     }
   ],
   "criteria": {
     "cabin": "business",
     "destination_region": "Europe",
-    "end_date": "2027-12-17",
+    "end_date": "2027-12-18",
     "max_effective_cost_exclusive": 100000,
     "minimum_confirmed_seats": 2,
     "origins": [
@@ -819,10 +772,10 @@
       "JFK",
       "LGA"
     ],
-    "start_date": "2026-12-17",
+    "start_date": "2026-12-18",
     "trip_focus": "couple experiential Europe"
   },
-  "generated_at": "2026-12-17T17:16:13.249180+00:00",
+  "generated_at": "2026-12-18T16:51:30.829243+00:00",
   "notes": [
     "Uses Seats.aero cached availability, not live airline search.",
     "The scanner reuses one server-filtered NYC-to-Europe gateway snapshot for both watches and performs at most 24 trip-detail lookups total.",
