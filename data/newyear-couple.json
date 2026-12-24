@@ -44,7 +44,7 @@
   },
   "destinations": [],
   "destinations_with_matching_two_seat_return": 0,
-  "generated_at": "2026-12-23T18:00:31.711172+00:00",
+  "generated_at": "2026-12-24T17:50:52.328589+00:00",
   "notes": [
     "Uses Seats.aero cached availability, not live airline search.",
     "For AmEx-transferable programs, the <100k threshold is applied to approximate Membership Rewards required after the standard transfer ratio; United uses United miles.",
@@ -53,7 +53,7 @@
     "Some current AmEx airline partners are not direct Seats.aero cached API sources and are not included in this feed.",
     "Verify promising itineraries directly with the loyalty program before transferring points or booking."
   ],
-  "outbound_candidates_with_two_seat_trip_data": 0,
+  "outbound_candidates_with_two_seat_trip_data": 1,
   "programs": {
     "aeromexico": {
       "funding": "AmEx Membership Rewards",

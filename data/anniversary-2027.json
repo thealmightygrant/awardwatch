@@ -33,65 +33,14 @@
     ],
     "return_origins": "any Europe airport represented in Seats.aero regional cache"
   },
-  "generated_at": "2026-12-23T18:00:33.807698+00:00",
+  "generated_at": "2026-12-24T17:50:54.633001+00:00",
   "notes": [
     "The return is deliberately open-jaw: it can leave from a different European city after the UK portion.",
     "This watch requires at least two reported business-class seats in both directions.",
     "Seats.aero data is cached. Verify promising itineraries directly with the relevant loyalty program before transferring points or booking.",
     "October 2027 award inventory may not appear until it enters each program's booking horizon."
   ],
-  "outbound_options": [
-    {
-      "airlines": "DL, VS",
-      "availability_id": "3KhFYAObPpk80tFDVjxTYx5YTmx",
-      "date": "2027-09-14",
-      "destination": "LHR",
-      "direct": false,
-      "origin": "EWR",
-      "points": 80500,
-      "remaining_seats": 2,
-      "source": "flyingblue",
-      "trips": [
-        {
-          "arrives_at": "2027-09-15T11:00:00Z",
-          "cabin": "business",
-          "carriers": "DL, VS",
-          "departs_at": "2027-09-14T19:55:00Z",
-          "flight_numbers": "DL5718, VS12",
-          "mixed_cabin_pct": null,
-          "points": 80500,
-          "remaining_seats": 2,
-          "segments": [
-            {
-              "aircraft": "E75",
-              "arrives_at": "2027-09-14T21:20:00Z",
-              "departs_at": "2027-09-14T19:55:00Z",
-              "destination": "BOS",
-              "fare_class": "O",
-              "flight_number": "DL5718",
-              "origin": "EWR"
-            },
-            {
-              "aircraft": "789",
-              "arrives_at": "2027-09-15T11:00:00Z",
-              "departs_at": "2027-09-14T23:35:00Z",
-              "destination": "LHR",
-              "fare_class": "G",
-              "flight_number": "VS12",
-              "origin": "BOS"
-            }
-          ],
-          "source": "flyingblue",
-          "stops": 1,
-          "tax_currency": "USD",
-          "tax_currency_symbol": null,
-          "taxes_minor_units": 23000,
-          "trip_id": "3NpkS2xQHOOJwZDWMoZzONKUUiY"
-        }
-      ],
-      "updated_at": "2026-12-22T14:56:32.626808Z"
-    }
-  ],
+  "outbound_options": [],
   "return_options": [
     {
       "airlines": "MS",
@@ -191,7 +140,7 @@
           "trip_id": "3MXRK6t2nnhNHxJXkvsZSF8HZbP"
         }
       ],
-      "updated_at": "2026-12-23T09:14:02.069868Z"
+      "updated_at": "2026-12-23T22:50:20.951284Z"
     },
     {
       "airlines": "MS",
@@ -241,7 +190,7 @@
           "trip_id": "3L3aIA83m1oxdcIKjt1WgpaZGKg"
         }
       ],
-      "updated_at": "2026-12-23T09:12:40.527635Z"
+      "updated_at": "2026-12-23T21:56:18.983514Z"
     },
     {
       "airlines": "MS",
@@ -287,7 +236,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15190,
+          "taxes_minor_units": 15160,
           "trip_id": "3LrD6eVsjWwa11VSticZOVAx89J"
         },
         {
@@ -323,11 +272,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15190,
+          "taxes_minor_units": 15160,
           "trip_id": "3MiXmPcFhxUva5E1iAY0Xvxy8tW"
         }
       ],
-      "updated_at": "2026-12-23T09:13:51.554647Z"
+      "updated_at": "2026-12-24T17:45:28.415466Z"
     },
     {
       "airlines": "MS",
