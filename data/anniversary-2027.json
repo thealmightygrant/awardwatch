@@ -33,7 +33,7 @@
     ],
     "return_origins": "any Europe airport represented in Seats.aero regional cache"
   },
-  "generated_at": "2026-12-26T16:54:44.901953+00:00",
+  "generated_at": "2026-12-27T17:27:14.231505+00:00",
   "notes": [
     "The return is deliberately open-jaw: it can leave from a different European city after the UK portion.",
     "This watch requires at least two reported business-class seats in both directions.",
@@ -236,7 +236,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15160,
+          "taxes_minor_units": 15140,
           "trip_id": "3LrD6eVsjWwa11VSticZOVAx89J"
         },
         {
@@ -272,11 +272,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15160,
+          "taxes_minor_units": 15140,
           "trip_id": "3MiXmPcFhxUva5E1iAY0Xvxy8tW"
         }
       ],
-      "updated_at": "2026-12-24T17:45:28.415466Z"
+      "updated_at": "2026-12-27T13:41:23.701603Z"
     },
     {
       "airlines": "MS",
@@ -472,7 +472,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 14530,
+          "taxes_minor_units": 14520,
           "trip_id": "3L1dwvlKpNPB92udzKfzst8sKNN"
         },
         {
@@ -508,7 +508,7 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 14530,
+          "taxes_minor_units": 14520,
           "trip_id": "3L1dwtTTKQWA5ZSpkLtKf5CPWWk"
         },
         {
@@ -544,11 +544,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 14530,
+          "taxes_minor_units": 14520,
           "trip_id": "3L1dwwuaggmG2xVKSgbIdYyDSwj"
         }
       ],
-      "updated_at": "2026-12-25T05:33:38.507Z"
+      "updated_at": "2026-12-27T10:25:58.323028Z"
     }
   ],
   "source": "Seats.aero cached availability",
