@@ -33,7 +33,7 @@
     ],
     "return_origins": "any Europe airport represented in Seats.aero regional cache"
   },
-  "generated_at": "2026-12-30T23:26:20.455175+00:00",
+  "generated_at": "2026-12-31T18:54:25.045527+00:00",
   "notes": [
     "The return is deliberately open-jaw: it can leave from a different European city after the UK portion.",
     "This watch requires at least two reported business-class seats in both directions.",
@@ -538,11 +538,11 @@
     },
     {
       "airlines": "MS",
-      "availability_id": "3KiFNVcyNioIWrjkDGYnPXGSs2e",
+      "availability_id": "3KiFXZUDkU4nrnGQTYfIgYsG76X",
       "date": "2027-10-04",
       "destination": "JFK",
       "direct": false,
-      "origin": "MXP",
+      "origin": "IST",
       "points": 90000,
       "remaining_seats": 2,
       "source": "aeroplan",
@@ -551,20 +551,56 @@
           "arrives_at": "2027-10-05T10:25:00Z",
           "cabin": "business",
           "carriers": "MS",
-          "departs_at": "2027-10-04T17:50:00Z",
-          "flight_numbers": "MS706, MS985",
+          "departs_at": "2027-10-04T03:50:00Z",
+          "flight_numbers": "MS746, MS985",
+          "mixed_cabin_pct": null,
+          "points": 90000,
+          "remaining_seats": 2,
+          "segments": [
+            {
+              "aircraft": "7M8",
+              "arrives_at": "2027-10-04T06:10:00Z",
+              "departs_at": "2027-10-04T03:50:00Z",
+              "destination": "CAI",
+              "fare_class": "I",
+              "flight_number": "MS746",
+              "origin": "IST"
+            },
+            {
+              "aircraft": "789",
+              "arrives_at": "2027-10-05T10:25:00Z",
+              "departs_at": "2027-10-05T05:50:00Z",
+              "destination": "JFK",
+              "fare_class": "I",
+              "flight_number": "MS985",
+              "origin": "CAI"
+            }
+          ],
+          "source": "aeroplan",
+          "stops": 1,
+          "tax_currency": "CAD",
+          "tax_currency_symbol": "$",
+          "taxes_minor_units": 14520,
+          "trip_id": "3Kw9PgNSWHmqX9LvsaHcdIKUjT6"
+        },
+        {
+          "arrives_at": "2027-10-05T10:25:00Z",
+          "cabin": "business",
+          "carriers": "MS",
+          "departs_at": "2027-10-04T18:35:00Z",
+          "flight_numbers": "MS736, MS985",
           "mixed_cabin_pct": null,
           "points": 90000,
           "remaining_seats": 2,
           "segments": [
             {
               "aircraft": "738",
-              "arrives_at": "2027-10-04T22:30:00Z",
-              "departs_at": "2027-10-04T17:50:00Z",
+              "arrives_at": "2027-10-04T20:55:00Z",
+              "departs_at": "2027-10-04T18:35:00Z",
               "destination": "CAI",
               "fare_class": "I",
-              "flight_number": "MS706",
-              "origin": "MXP"
+              "flight_number": "MS736",
+              "origin": "IST"
             },
             {
               "aircraft": "789",
@@ -580,27 +616,27 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15140,
-          "trip_id": "3Kqh6LJc6qNq7HOcJR4G11Y5LdR"
+          "taxes_minor_units": 14520,
+          "trip_id": "3Kw9PRSSvQaF91WTcagt8aAljxp"
         },
         {
           "arrives_at": "2027-10-05T10:25:00Z",
           "cabin": "business",
           "carriers": "MS",
           "departs_at": "2027-10-04T14:00:00Z",
-          "flight_numbers": "MS704, MS985",
+          "flight_numbers": "MS738, MS985",
           "mixed_cabin_pct": null,
           "points": 90000,
           "remaining_seats": 2,
           "segments": [
             {
-              "aircraft": "32N",
-              "arrives_at": "2027-10-04T18:40:00Z",
+              "aircraft": "7M8",
+              "arrives_at": "2027-10-04T16:20:00Z",
               "departs_at": "2027-10-04T14:00:00Z",
               "destination": "CAI",
               "fare_class": "I",
-              "flight_number": "MS704",
-              "origin": "MXP"
+              "flight_number": "MS738",
+              "origin": "IST"
             },
             {
               "aircraft": "789",
@@ -616,11 +652,11 @@
           "stops": 1,
           "tax_currency": "CAD",
           "tax_currency_symbol": "$",
-          "taxes_minor_units": 15140,
-          "trip_id": "3MiPY5oxVs1gqja3GhZXwsqKMi5"
+          "taxes_minor_units": 14520,
+          "trip_id": "3Kw9Pfkt7QZRu8bIExP3nqP1kpY"
         }
       ],
-      "updated_at": "2026-12-29T03:37:14.716452Z"
+      "updated_at": "2026-12-31T01:20:31.263698Z"
     }
   ],
   "source": "Seats.aero cached availability",
