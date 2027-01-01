@@ -33,7 +33,7 @@
     ],
     "return_origins": "any Europe airport represented in Seats.aero regional cache"
   },
-  "generated_at": "2026-12-31T18:54:25.045527+00:00",
+  "generated_at": "2027-01-01T18:57:08.891276+00:00",
   "notes": [
     "The return is deliberately open-jaw: it can leave from a different European city after the UK portion.",
     "This watch requires at least two reported business-class seats in both directions.",
@@ -434,7 +434,7 @@
           "trip_id": "3L1e3EurX4tVOCBg8uGOWHGVxAq"
         }
       ],
-      "updated_at": "2026-12-30T09:50:50.815434Z"
+      "updated_at": "2026-12-31T20:26:15.051135Z"
     },
     {
       "airlines": "MS",
